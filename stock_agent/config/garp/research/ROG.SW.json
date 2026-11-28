@@ -9,11 +9,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 415.8,
-      "period": "close 2026-11-12",
-      "source": "halo-technologies.com/markets/shares/swx/ro",
-      "asOf": "2026-11-12",
-      "note": "CHF. Cross-check: cash.ch 2026-10-20 quoted 385.50 (intraday 396.50); marketscreener market cap CHF 325bn consistent with about 410. Halo page is for ticker 'RO' (Roche Holding Ltd) with about 784m-share market cap, i.e. Genussschein-equivalent; not separately confirmed for ROG line."
+      "value": 412.8,
+      "period": "close",
+      "source": "stockanalysis.com/quote/swx/RO/history",
+      "asOf": "2026-11-27",
+      "note": "CHF. stockanalysis SWX:RO line (same line as the previous halo-technologies RO quote); previous 415.8 (2026-11-12). Class label not shown on page."
     },
     "high52w": {
       "value": 415.8,

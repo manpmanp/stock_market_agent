@@ -8,25 +8,25 @@
   "retrievedAt": "2026-11-13T09:00:00+01:00",
   "facts": {
     "price": {
-      "value": 285.95,
+      "value": 264.5,
       "period": "close",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
-      "note": ""
+      "source": "stockanalysis.com/quote/cph/NOVO.B",
+      "asOf": "2026-11-20",
+      "note": "previous 285.95 (2026-11-16)"
     },
     "high52w": {
-      "value": null,
-      "period": "",
-      "source": "",
-      "asOf": "2026-11-13",
-      "note": "unavailable. Context: share fell ~17-18% on 4 Feb 2026 on guidance for a 2026 sales decline."
+      "value": 409.95,
+      "period": "52w",
+      "source": "stockanalysis.com/quote/cph/NOVO.B",
+      "asOf": "2026-11-20",
+      "note": ""
     },
     "low52w": {
-      "value": null,
-      "period": "",
-      "source": "",
-      "asOf": "2026-11-13",
-      "note": "unavailable"
+      "value": 224.25,
+      "period": "52w",
+      "source": "stockanalysis.com/quote/cph/NOVO.B",
+      "asOf": "2026-11-20",
+      "note": ""
     },
     "sharesOutstanding": {
       "value": 4420,

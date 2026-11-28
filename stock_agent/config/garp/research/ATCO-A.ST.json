@@ -15,18 +15,18 @@
       "note": ""
     },
     "high52w": {
-      "value": null,
-      "period": "n/a",
-      "source": "",
-      "asOf": "2026-11-13",
-      "note": "unavailable"
+      "value": 214.1,
+      "period": "52w",
+      "source": "stockanalysis.com/quote/sto/ATCO.A",
+      "asOf": "2026-10-23",
+      "note": ""
     },
     "low52w": {
-      "value": null,
-      "period": "n/a",
-      "source": "",
-      "asOf": "2026-11-13",
-      "note": "unavailable"
+      "value": 149.45,
+      "period": "52w",
+      "source": "stockanalysis.com/quote/sto/ATCO.A",
+      "asOf": "2026-10-23",
+      "note": ""
     },
     "sharesOutstanding": {
       "value": 4880,

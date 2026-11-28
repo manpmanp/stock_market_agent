@@ -15,18 +15,18 @@
       "note": ""
     },
     "high52w": {
-      "value": null,
-      "period": "",
-      "source": "",
-      "asOf": "2026-11-13",
-      "note": "unavailable"
+      "value": 205.0,
+      "period": "52w",
+      "source": "stockanalysis.com/quote/sto/NDA.SE",
+      "asOf": "2026-10-21",
+      "note": ""
     },
     "low52w": {
-      "value": null,
-      "period": "",
-      "source": "",
-      "asOf": "2026-11-13",
-      "note": "unavailable"
+      "value": 153.85,
+      "period": "52w",
+      "source": "stockanalysis.com/quote/sto/NDA.SE",
+      "asOf": "2026-10-21",
+      "note": ""
     },
     "sharesOutstanding": {
       "value": null,

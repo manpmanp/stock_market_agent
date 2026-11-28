@@ -1,5 +1,5 @@
 {
- "runAt": "2026-11-16T15:13:45Z",
+ "runAt": "2026-11-28T08:51:18Z",
  "title": "Defensive GARP research: top 5 Nordic and top 10 global",
  "files": [
   {
@@ -19,18 +19,18 @@
      "note": ""
     },
     "high52w": {
-     "value": null,
-     "period": "n/a",
-     "source": "",
-     "asOf": "2026-11-13",
-     "note": "unavailable; stockanalysis 52w change -3.22%"
+     "value": 365.4,
+     "period": "52w",
+     "source": "stockanalysis.com/quote/sto/ADDT.B",
+     "asOf": "2026-10-23",
+     "note": ""
     },
     "low52w": {
-     "value": null,
-     "period": "n/a",
-     "source": "",
-     "asOf": "2026-11-13",
-     "note": "unavailable"
+     "value": 283.2,
+     "period": "52w",
+     "source": "stockanalysis.com/quote/sto/ADDT.B",
+     "asOf": "2026-10-23",
+     "note": ""
     },
     "sharesOutstanding": {
      "value": 270.08,
@@ -657,18 +657,18 @@
      "note": ""
     },
     "high52w": {
-     "value": null,
-     "period": "n/a",
-     "source": "",
-     "asOf": "2026-11-13",
-     "note": "unavailable"
+     "value": 214.1,
+     "period": "52w",
+     "source": "stockanalysis.com/quote/sto/ATCO.A",
+     "asOf": "2026-10-23",
+     "note": ""
     },
     "low52w": {
-     "value": null,
-     "period": "n/a",
-     "source": "",
-     "asOf": "2026-11-13",
-     "note": "unavailable"
+     "value": 149.45,
+     "period": "52w",
+     "source": "stockanalysis.com/quote/sto/ATCO.A",
+     "asOf": "2026-10-23",
+     "note": ""
     },
     "sharesOutstanding": {
      "value": 4880,
@@ -1303,28 +1303,28 @@
    "currency": "SEK",
    "sector": "Health Care / radiation therapy equipment and software",
    "businessSummary": "Maker of radiotherapy and radiosurgery systems (Versa HD, Unity MR-linac, Leksell Gamma Knife), oncology software and services; fiscal year ends 30 April.",
-   "retrievedAt": "2026-11-13T12:00:00+01:00",
+   "retrievedAt": "2026-11-28T12:00:00+01:00",
    "facts": {
     "price": {
      "value": 63.45,
      "period": "close",
      "source": "debelegger.nl/en/stock/EKTA-B.ST",
      "asOf": "2026-11-16",
-     "note": ""
+     "note": "Latest verified SEK close found. Investing.com (2026-11-25, Q2 day) quotes 63.35 after +2.84% but labels it with a dollar sign (currency unclear). Nordnet shows 61.90 undated. Close of 2026-11-27 NOT found."
     },
     "high52w": {
-     "value": null,
-     "period": "n/a",
-     "source": "n/a",
-     "asOf": "2026-11-13",
-     "note": "unavailable"
+     "value": 66.7,
+     "period": "52-week range (SEK), as shown 2026-10-08",
+     "source": "se.investing.com/equities/elekta (cached page 2026-10-08)",
+     "asOf": "2026-10-08",
+     "note": "Conflict: investing.com Q2 article (2026-11-25) says 'approaching 52-week high of 69.15' (currency unclear). Window may have moved by 2026-11-27; unverified."
     },
     "low52w": {
-     "value": null,
-     "period": "n/a",
-     "source": "n/a",
-     "asOf": "2026-11-13",
-     "note": "unavailable"
+     "value": 41.86,
+     "period": "52-week range (SEK), as shown 2026-10-08",
+     "source": "se.investing.com/equities/elekta (cached page 2026-10-08)",
+     "asOf": "2026-10-08",
+     "note": "Low likely set around Nov 2025 (close 44.54 on 2025-11-25); may have rolled out of the 52-week window by 2026-11-27, so the true current low is probably higher. Unverified."
     },
     "sharesOutstanding": {
      "value": 397.06,
@@ -1334,46 +1334,46 @@
      "note": ""
     },
     "marketCap": {
-     "value": 23170,
-     "period": "2026-10-26",
-     "source": "derived: 58.35 x 397.06m",
-     "asOf": "2026-10-26",
-     "note": ""
+     "value": 25193,
+     "period": "2026-11-16",
+     "source": "derived: 63.45 x 397.06m",
+     "asOf": "2026-11-16",
+     "note": "Share count from stockanalysis 2026-10-02."
     },
     "netDebt": {
      "value": 3576,
      "period": "31 Jul 2026 (company)",
      "source": "Elekta Q1 2026/27 report (storage.mfn.se, 2026-08-27)",
      "asOf": "2026-08-27",
-     "note": "3,863 a year earlier. Lease treatment unverified. Stockanalysis shows 4,530 (probably incl. leases)."
+     "note": "Q1 figure retained: Q2 net debt not found (inderes release and transcript omit it; full PDF not located). 3,863 a year earlier at Q1. Lease treatment unverified. Stockanalysis shows 4,530 (probably incl. leases). Q2 financing: EUR/SEK 1,100m EIB loan (six-year) and SEK 850m bond (four-year) per Investing.com; transcript summary says EUR 100m EIB and SEK 85m bond (conflict, likely transcription error); unutilized facilities about SEK 3.75-3.8bn."
     },
     "enterpriseValue": {
-     "value": 26746,
+     "value": 28769,
      "period": "derived",
-     "source": "derived: 23,170 + 3,576",
-     "asOf": "2026-10-26",
-     "note": ""
+     "source": "derived: 25,193 + 3,576 (Q1 net debt)",
+     "asOf": "2026-11-16",
+     "note": "Net debt is the 31 Jul 2026 figure (Q2 not found)."
     },
     "peTrailing": {
      "value": null,
-     "period": "TTM Jul 2026",
-     "source": "Elekta Q1 2026/27 report (storage.mfn.se, 2026-08-27)",
-     "asOf": "2026-08-27",
-     "note": "Not meaningful: reported EPS TTM -0.95 (FY2025/26 -1.36 after 1,363 Q4 impairments and IACs; Q1 0.69 vs 0.28)."
+     "period": "TTM Oct 2026",
+     "source": "https://www.inderes.fi/en/releases/second-quarter-august-october-202627",
+     "asOf": "2026-11-25",
+     "note": "Not meaningful: reported EPS TTM -0.42 (FY2025/26 -1.36 after 1,363 Q4 impairments/IACs; H1 26/27 1.82 vs H1 25/26 0.88). Adjusted EPS TTM 3.29 (2.43 + 1.82 - 0.96) gives P/E about 19.3 at 63.45."
     },
     "peForward": {
-     "value": 14.9,
+     "value": 16.2,
      "period": "FY2026/27E",
-     "source": "derived: 58.35 / consensus adjusted EPS 3.91",
-     "asOf": "2026-10-26",
-     "note": "Consensus EPS FY2026/27 is adjusted (range 3.24-4.43; stockanalysis, S&P, 2026-10-05). FY2025/26 adjusted EPS 2.43."
+     "source": "derived: 63.45 / consensus adjusted EPS 3.91 (stockanalysis, 2026-10-05, pre-Q2, stale)",
+     "asOf": "2026-11-16",
+     "note": "Consensus EPS 3.91 is adjusted (range 3.24-4.43) and pre-dates Q2; post-Q2 revisions not found. H1 adjusted EPS 1.82 already."
     },
     "evEbitTrailing": {
-     "value": 12.1,
-     "period": "TTM Jul 2026 adjusted EBIT",
-     "source": "derived: EV 26,746 / 2,211",
-     "asOf": "2026-10-26",
-     "note": "Adjusted EBIT TTM = FY25/26 2,051 + Q1 395 - Q1 prior 235. On reported EBIT (234 + 395 - 219 = 410) the multiple is about 65 (impairments). Stockanalysis EBIT 1,531 does not reconcile with the company (conflict recorded). Adjusted EBIT is EBIT, not EBITA; company also reports adjusted EBITC."
+     "value": 11.9,
+     "period": "TTM Oct 2026 adjusted EBIT",
+     "source": "derived: EV 28,769 / 2,410",
+     "asOf": "2026-11-16",
+     "note": "Adjusted EBIT TTM = FY25/26 2,051 + H1 1,005 - H1 prior 646 = 2,410 (margin 14.3% vs Investing.com rolling 14.0%, small conflict). Q2 and H1 26/27 adjusted equals reported EBIT (no IACs). On reported EBIT TTM (234 + 1,005 - 609 = 630) the multiple is about 45.7 (Q4 impairments). Adjusted EBIT is EBIT, not EBITA; company also reports adjusted EBITC."
     },
     "evEbitForward": {
      "value": null,
@@ -1385,23 +1385,23 @@
     "evEbitdaTrailing": {
      "value": 9.7,
      "period": "TTM Jul 2026",
-     "source": "derived: EV 26,746 / EBITDA 2,751",
+     "source": "derived: EV 26,746 / EBITDA 2,751 (Q1 basis, not refreshed)",
      "asOf": "2026-10-26",
-     "note": "EBITDA implied = net debt 3,576 / reported ND/EBITDA 1.30 (derived; definition adjusted vs reported not stated). Stockanalysis 12.13 on different basis."
+     "note": "STALE: EBITDA 2,751 is the Q1-based implied figure (net debt 3,576 / ND/EBITDA 1.30); EV now 28,769 so multiple on refreshed EV would be about 10.5 but EBITDA understates after Q2 profit increase. Q2 EBITDA not found. Stockanalysis 12.13 on different basis."
     },
     "fcfTTM": {
-     "value": 1312,
-     "period": "TTM Jul 2026 (before dividend and M&A)",
-     "source": "derived: FY25/26 1,158 - Q1 -266 + prior Q1 -420 -> 1,158 - 266 + 420",
-     "asOf": "2026-08-27",
-     "note": "Company definition (after capitalised R&D). Stockanalysis shows 2,435 as OCF - capex only, excluding 890 capitalised intangibles; conflict recorded."
+     "value": 1063,
+     "period": "TTM Oct 2026 (before dividend and M&A)",
+     "source": "https://uk.investing.com/news/stock-market-news/elekta-q2-fy2027-slides-margins-nearly-double-sales-return-to-growth-93CH-5003547 (rolling 12m FCF 1,063 vs 1,767); cross-check FY25/26 1,158 + H1 -218 - H1 prior -124 = 1,064",
+     "asOf": "2026-11-25",
+     "note": "Company definition (after capitalised R&D). Q2 FCF 48 vs 296 (working capital, receivables/payables timing; prior-year Q2 included 75 tax refund); H1 -218 vs -124. Management expects meaningful H2 improvement. Stockanalysis OCF-capex basis differs (conflict recorded earlier)."
     },
     "fcfYield": {
-     "value": 0.0566,
-     "period": "TTM Jul 2026",
-     "source": "derived: 1,312 / 23,170",
-     "asOf": "2026-10-26",
-     "note": "Company mid-term target FCF about 10% of sales; TTM about 7.9% of sales 16,608."
+     "value": 0.0422,
+     "period": "TTM Oct 2026",
+     "source": "derived: 1,063 / 25,193",
+     "asOf": "2026-11-16",
+     "note": "TTM FCF about 6.3% of sales 16,898 vs company mid-term target about 10%."
     },
     "dividendPerShare": {
      "value": 2.4,
@@ -1411,10 +1411,10 @@
      "note": ""
     },
     "dividendYield": {
-     "value": 0.0411,
+     "value": 0.0378,
      "period": "FY2025/26",
-     "source": "derived: 2.40 / 58.35",
-     "asOf": "2026-10-26",
+     "source": "derived: 2.40 / 63.45",
+     "asOf": "2026-11-16",
      "note": ""
     },
     "payoutRatio": {
@@ -1422,14 +1422,14 @@
      "period": "FY2025/26",
      "source": "n/a",
      "asOf": "2026-11-13",
-     "note": "Not meaningful: EPS negative; dividend about 953 vs company FCF 1,158 (derived 2.40 x 397.06)."
+     "note": "Not meaningful on reported FY2025/26 EPS (negative); dividend about 953 vs TTM FCF 1,063 (derived 2.40 x 397.06)."
     },
     "netDebtToEbitda": {
      "value": 1.3,
      "period": "31 Jul 2026",
      "source": "Elekta Q1 2026/27 report (storage.mfn.se, 2026-08-27)",
      "asOf": "2026-08-27",
-     "note": "1.17 a year earlier; 1.24 at 30 Apr 2026; 1.06 at 30 Apr 2025. Rising."
+     "note": "Q1 figure retained (31 Jul 2026); Q2 ND/EBITDA not found in available sources. 1.17 a year earlier; 1.24 at 30 Apr 2026; 1.06 at 30 Apr 2025. Rising through Q1; Q2 unknown (Q2 FCF only 48)."
     },
     "interestCoverage": {
      "value": 5.93,
@@ -1450,7 +1450,7 @@
      "period": "rolling 12m to 31 Jul 2026",
      "source": "Elekta Q1 2026/27 report (storage.mfn.se, 2026-08-27)",
      "asOf": "2026-08-27",
-     "note": "3% a year earlier."
+     "note": "Q1 rolling-12m figure retained (3% a year earlier); Q2 ROE not found. TTM net income would be positive-ish on Q2 trend but unverified."
     },
     "beta5y": {
      "value": 0.96,
@@ -1475,13 +1475,25 @@
        "consensus": 5833,
        "bookToBill_conflict": "0.96 (EFN/Direkt) vs 1.04 (Borsvarlden); company report not read"
       },
-      "note": "Q4 cited weak Middle East and Southeast Asia and stricter booking criteria. Order backlog not disclosed in Q1 report."
+      "note": "Q4 cited weak Middle East and Southeast Asia and stricter booking criteria. Order backlog not disclosed in Q1 report.",
+      "Q2_2026_27": {
+       "gross": null,
+       "change_cc": 0.03,
+       "bookToBill": 1,
+       "prior_bookToBill": 1,
+       "H1_bookToBill": 1.05,
+       "H1_prior_bookToBill": 1.03,
+       "source": "https://www.inderes.fi/en/releases/second-quarter-august-october-202627",
+       "note": "Gross order intake in SEK and backlog not found (Inderes/transcript omit). Investing.com: order growth about 3% vs industry about 6%. China book-to-bill well above 1, no number."
+      }
      },
      "organicGrowth": {
       "Q1_2026_27": -0.02,
       "Q4_2025_26": -0.01,
       "FY2025_26_sales_change_reported": -0.072,
-      "note": "Q1: Solutions -9%, Services +5%."
+      "note": "Q2: +5% cc (reported +7%; Solutions +5%, Service +5%); Americas +15%, China +11%, TIMEA +18%, Europe +1%, APJ -17% (Investing.com). Q1: -2% (Solutions -9%, Services +5%). Source https://www.inderes.fi/en/releases/second-quarter-august-october-202627",
+      "Q2_2026_27": 0.05,
+      "H1_2026_27": 0.02
      },
      "adjEbitMargin": {
       "Q1_2026_27": 0.112,
@@ -1489,12 +1501,16 @@
       "Q4_2025_26": 0.189,
       "FY2025_26": 0.123,
       "FY2024_25": 0.116,
-      "note": "Q1 gross margin 42.6% incl. about 150bp from a 53 US tariff refund (one-off)."
+      "note": "Q2 adjusted EBIT 610 vs 411, equals reported EBIT (no IACs), gross margin 39.0% incl. 33 final US tariff refund (about 80bp; total refunds 86, no more expected; ongoing tariff cost about 50). Q1 gross margin 42.6% note: Q1 incl. 53 refund. Source https://www.inderes.fi/en/releases/second-quarter-august-october-202627; Investing.com.",
+      "Q2_2026_27": 0.14,
+      "Q2_2025_26": 0.101,
+      "H1_2026_27": 0.127,
+      "H1_2025_26": 0.084
      },
      "targets": {
-      "FY2026_27_guidance": "sales +2-4% cc; adjusted EBIT margin 12.5-13.5% (set 2026-06-17, reiterated 2026-08-27)",
+      "FY2026_27_guidance": "sales +2-4% cc; adjusted EBIT margin 12.5-13.5% (set 2026-06-17, reiterated 2026-08-27 and 2026-11-25)",
       "midTerm_FY2028_29": "mid-single-digit sales CAGR cc FY25/26-FY28/29; adjusted EBIT margin 14-16%; FCF about 10% of sales",
-      "status": "Q1 below both guidance ranges (sales -2% cc, margin 11.2%) though Q1 is seasonally weak. Prior (pre-June 2026) targets and whether they were cut could not be verified."
+      "status": "H1 adjusted EBIT margin 12.7% is inside the FY26/27 range 12.5-13.5% (guidance unchanged 2026-11-25); H1 organic sales +2% is at the low end of +2-4%. Annualised cost savings 'well above' SEK 500m. H2 gross margin guidance declined."
      }
     },
     "history": [
@@ -1548,15 +1564,37 @@
       "source": "Elekta Q1 2026/27 report (storage.mfn.se, 2026-08-27) comparatives (stockanalysis EBIT 1,366 conflicts); includes 1,363 Q4 impairments/IACs"
      },
      {
-      "period": "TTM Jul 2026",
-      "revenue": 16608,
-      "ebit": 410,
-      "ebitMargin": 0.025,
-      "eps": -0.95,
-      "fcf": 1312,
-      "adjEbit": 2211,
-      "adjEbitMargin": 0.133,
-      "source": "derived from company FY and Q1 figures"
+      "period": "TTM Oct 2026",
+      "revenue": 16898,
+      "ebit": 630,
+      "ebitMargin": 0.037,
+      "eps": -0.42,
+      "fcf": 1063,
+      "adjEbit": 2410,
+      "adjEbitMargin": 0.143,
+      "source": "derived: FY25/26 + H1 26/27 - H1 25/26 (Elekta Q2 report via inderes.fi 2026-11-25); revenue 16,898 and FCF 1,063 match Investing.com rolling figures"
+     },
+     {
+      "period": "H1 FY2026/27 (May-Oct 2026)",
+      "revenue": 7896,
+      "ebit": 1005,
+      "ebitMargin": 0.127,
+      "eps": 1.82,
+      "fcf": -218,
+      "adjEbit": 1005,
+      "adjEbitMargin": 0.127,
+      "source": "https://www.inderes.fi/en/releases/second-quarter-august-october-202627 (H1 25/26: sales 7,716, EBIT 609, adj EBIT 646, EPS 0.88, FCF -124)"
+     },
+     {
+      "period": "Q2 FY2026/27 (Aug-Oct 2026)",
+      "revenue": 4360,
+      "ebit": 610,
+      "ebitMargin": 0.14,
+      "eps": 1.13,
+      "fcf": 48,
+      "adjEbit": 610,
+      "adjEbitMargin": 0.14,
+      "source": "https://www.inderes.fi/en/releases/second-quarter-august-october-202627 (Q2 25/26: sales 4,070, EBIT 390, adj EBIT 411, EPS 0.60, adj 0.65, FCF 296)"
      }
     ],
     "historicalMultiples": {
@@ -1576,48 +1614,51 @@
      "targetAvg": 58.26,
      "targetHigh": 90,
      "targetLow": 41,
-     "source": "stockanalysis.com/forecast (rating counts Sep 2026, targets 2026-09-02; price at that time lower, stale)",
+     "source": "stockanalysis.com/forecast (rating counts Sep 2026, targets 2026-09-02; PRE-Q2, stale). Post-Q2 broker targets seen on nordnet, undated: Pareto 75 (from 68), DNB Carnegie 75 (from 70), SB1 72 (from 70), SEB 62 (from 63), Barclays 52 (from 49.5); unverified dates, not a consensus.",
      "asOf": "2026-10-05"
     },
     "forwardEstimates": {
      "epsNextFY": 3.91,
      "epsFY2": null,
      "revenueGrowthNextFY": 0.0311,
-     "source": "stockanalysis.com/forecast 2026-10-05 (adjusted EPS FY2026/27E 3.91 from 2.43; revenue 17.24bn)"
+     "source": "stockanalysis.com/forecast 2026-10-05 (adjusted EPS FY2026/27E 3.91 from 2.43; revenue 17.24bn; FY2027/28E EPS 4.25); PRE-Q2, post-Q2 revisions not found"
     },
     "recentEvents": [
-     "Latest report is Q1 FY2026/27 (May-Jul), published 2026-08-27, NOT Q2: Q2 (Aug-Oct 2026) is due around late November 2026 (last year 2025-11-26). Q2 figures could not be used.",
-     "Q1: sales 3,536 (-3%; cons 3,635), adj EBIT 395 vs 235 (cons 318), orders 3,910, FCF -266, tariff refund 53 helped gross margin.",
-     "Q4 FY25/26 (2026-05-28): orders 4,567 vs consensus 5,833; impairments 1,096 non-cash; reported EBIT -461; dividend held at 2.40.",
-     "CMD 2026-06-17: new targets to FY2028/29. A headline mentions a SEK 500m cost-saving plan (Stockopedia) but page content and date not verified; not mentioned in Q1 report."
+     "Q2 FY2026/27 (Aug-Oct) published 2026-11-25: sales 4,360 (+7% reported, +5% cc; cons n/a), adj EBIT 610 vs 411 (margin 14.0% vs 10.1%), EPS 1.13 vs 0.60, orders +3% cc, book-to-bill 1.00, FCF 48 vs 296. Shares up about 3% on the day per Investing.com (price basis unclear). FY26/27 guidance unchanged.",
+     "H1 FY26/27: sales 7,896 (+2% cc), adj EBIT 1,005 (12.7%), EPS 1.82, FCF -218. No items affecting comparability in H1 26/27.",
+     "Q2 drivers: higher volumes, price increases, final US tariff refund 33, cost savings 'well above' SEK 500m annualised; fifth Must-Win Battle 'Customer at the Core'; CEO flagged APJ weakness (-17%), China centralised procurement pricing, tungsten/semiconductor cost inflation.",
+     "Financing in Q2: new EIB loan (six-year) and bond (four-year), RCF renewed two years, unutilised facilities about SEK 3.75-3.8bn; limited refinancing need until FY2029/30.",
+     "Q1 FY26/27 (2026-08-27): sales 3,536 (-3%), adj EBIT 395 vs 235, orders 3,910, FCF -266, tariff refund 53.",
+     "Q4 FY25/26 (2026-05-28): orders 4,567 vs consensus 5,833; impairments 1,096 non-cash; reported EBIT -461; dividend held at 2.40. CMD 2026-06-17: targets to FY2028/29."
     ],
     "valueTrapFlags": [
-     "Sales declining: FY2025/26 -7% reported, Q1 organic -2% (Solutions -9%); Q4 FY25/26 orders missed consensus by 22%.",
-     "Profit recovery is cost/mix driven: adjusted EBIT margin 11.2% in Q1 (up from 6.5%) but helped by a one-off tariff refund (about 150bp gross margin); reported EPS still negative TTM after large impairments.",
-     "Q1 below FY2026/27 guidance on both sales (-2% vs +2-4%) and margin (11.2% vs 12.5-13.5%).",
-     "Net debt/EBITDA up to 1.30x from 1.17x; Q1 operating cash flow 0 and FCF -266.",
-     "Quality of adjusted figures: large IACs (1,363 in Q4) while valuation uses adjusted EBIT/EPS; broker rating split 5 buy / 6 sell."
+     "Cash conversion weak: Q2 FCF 48 vs 296, H1 -218 (vs -124); TTM FCF 1,063 down from 1,767 a year earlier; TTM FCF about 6.3% of sales vs about 10% target (company says timing, H2 improvement expected).",
+     "Order growth only about 3% cc in Q2 (industry about 6%), book-to-bill 1.00; APJ sales -17%; order backlog and gross orders not disclosed in sources found.",
+     "Margin partly helped by one-offs/mix: Q2 gross margin includes 33 tariff refund (about 80bp); H1 margin 12.7% only at the low end of the 12.5-13.5% FY range ahead of a seasonally stronger H2; H2 gross margin guidance declined.",
+     "Net debt/EBITDA rose to 1.30x at Q1 (1.17x a year earlier); Q2 leverage not verified.",
+     "Quality of adjusted figures: reported EPS TTM still negative (-0.42) after 1,363 Q4 FY25/26 IACs although H1 26/27 reported equals adjusted; broker ratings split (5 buy / 6 sell in Sep 2026, pre-Q2)."
     ],
     "dataGaps": [
-     "Q2 FY2026/27 report not yet published as of 2026-11-13",
-     "52-week high/low",
-     "Prices dated 2026-10-26 or earlier",
+     "Close of 2026-11-27 not found (latest verified SEK close 63.45 on 2026-11-16)",
+     "52-week high/low current to 2026-11-27 (conflict 66.70 vs 69.15; low may have rolled)",
+     "Q2 net debt, ND/EBITDA, ROE, EBITDA (full Q2 PDF not located; inderes/transcript omit)",
+     "Gross order intake (SEK) and order backlog for Q2",
+     "Consensus ratings/targets/EPS after the Q2 report (stockanalysis snapshot is Sep-Oct 2026)",
+     "Q2 consensus for sales/EBIT (beat/miss vs consensus not verified)",
      "Prior financial targets and whether they were met/cut",
-     "Estimate revisions after Q1 (not found)",
      "FY2021/22-FY2023/24 company-reported EBIT and FCF (stockanalysis only)",
      "Historical P/E range",
-     "Order backlog (not disclosed)",
      "Company ROCE",
      "Net debt lease treatment"
     ]
    },
    "valuation": {
-    "asOf": "2026-11-13",
+    "asOf": "2026-11-28",
     "kind": "standard",
     "competitive": "weakening",
-    "method": "Next-12m adjusted EPS x justified P/E. Basis 3.5 = consensus FY2026/27E adjusted EPS 3.91 cut about 10% because Q1 ran below guidance (lead judgement). Price is the 2026-10-26 close (stale). Q2 report due late Nov 2026. Historical multiple ranges not verified by agents; justified multiples are lead estimates.",
+    "method": "Next-12m adjusted EPS x justified P/E. Basis 3.75 = consensus FY2026/27E adjusted EPS 3.91 (pre-Q2 snapshot) cut about 4% (lead judgement, 2026-11-28 refresh): the earlier 10% haircut for Q1 below guidance is reduced because Q2 (25 Nov 2026) lifted H1 adj. EBIT margin to 12.7%, inside the 12.5-13.5% guide, but kept partly because Q2 gross margin included a 33m tariff refund, H1 margin sits at the low end and cash conversion is weak. Price is the 2026-11-16 close (no newer verified close found). Historical multiple ranges not verified by agents; justified multiples are lead estimates.",
     "metricBasis": "EPS adjusted, FY2026/27E (consensus haircut)",
-    "basisValue": 3.5,
+    "basisValue": 3.75,
     "forwardDividendYield": 0.041,
     "qualityTier": "C",
     "role": "Value Recovery",
@@ -1630,28 +1671,28 @@
     "scenarios": {
      "bear": {
       "prob": 0.35,
-      "fairValue": 38.5,
+      "fairValue": 41.25,
       "epsCagr5y": 0,
       "exitPe5y": 11,
-      "note": "Orders stay weak, guidance missed, dividend cut. Justified multiple 11x on next-12m 3.50.",
+      "note": "Orders stay weak, guidance missed, dividend cut. Justified multiple 11x on next-12m 3.75.",
       "epsCagr10y": 0.01,
       "exitPe10y": 11
      },
      "base": {
       "prob": 0.45,
-      "fairValue": 55.65,
+      "fairValue": 59.63,
       "epsCagr5y": 0.06,
       "exitPe5y": 14,
-      "note": "Margin recovers toward 12-13% over two years. Justified multiple 15x on next-12m 3.71.",
+      "note": "Margin holds in the 12.5-13.5% guide and edges toward 14% over two years. Justified multiple 15x on next-12m 3.98.",
       "epsCagr10y": 0.05,
       "exitPe10y": 14
      },
      "bull": {
       "prob": 0.2,
-      "fairValue": 70.56,
+      "fairValue": 75.6,
       "epsCagr5y": 0.12,
       "exitPe5y": 17,
-      "note": "Order recovery and cost programme deliver. Justified multiple 18x on next-12m 3.92.",
+      "note": "Order recovery and cost programme deliver. Justified multiple 18x on next-12m 4.20.",
       "epsCagr10y": 0.08,
       "exitPe10y": 16
      }
@@ -1659,7 +1700,7 @@
     "whyItFits": "Wide-moat radiotherapy duopoly position (Morningstar view, analyst opinion) at EV/adjusted EBIT 12; included as the value-recovery test case.",
     "growthDrivers": "Replacement cycle of linear accelerators, Evo platform, emerging-market cancer care, cost savings.",
     "saturation": "Near multi-year lows on depressed earnings; consensus target equals the price.",
-    "principalRisk": "Earnings recovery keeps slipping: Q1 below guidance, order intake volatile, reported loss after 1.1bn impairments; the 4% dividend depends on recovery."
+    "principalRisk": "Earnings recovery keeps slipping: Q2 margin helped by a tariff refund, H1 margin at the low end of guidance, weak cash conversion (H1 FCF -218) and orders growing slower than the market; the 4% dividend depends on recovery."
    }
   },
   {
@@ -1679,18 +1720,18 @@
      "note": ""
     },
     "high52w": {
-     "value": null,
-     "period": "n/a",
-     "source": "n/a",
-     "asOf": "2026-11-13",
-     "note": "unavailable"
+     "value": 272.2,
+     "period": "52w",
+     "source": "stockanalysis.com/quote/sto/INDT",
+     "asOf": "2026-10-23",
+     "note": ""
     },
     "low52w": {
-     "value": null,
-     "period": "n/a",
-     "source": "n/a",
-     "asOf": "2026-11-13",
-     "note": "unavailable"
+     "value": 180.7,
+     "period": "52w",
+     "source": "stockanalysis.com/quote/sto/INDT",
+     "asOf": "2026-10-23",
+     "note": ""
     },
     "sharesOutstanding": {
      "value": 364.32,
@@ -2720,18 +2761,18 @@
      "note": ""
     },
     "high52w": {
-     "value": null,
-     "period": "",
-     "source": "",
-     "asOf": "2026-11-13",
-     "note": "unavailable"
+     "value": 205,
+     "period": "52w",
+     "source": "stockanalysis.com/quote/sto/NDA.SE",
+     "asOf": "2026-10-21",
+     "note": ""
     },
     "low52w": {
-     "value": null,
-     "period": "",
-     "source": "",
-     "asOf": "2026-11-13",
-     "note": "unavailable"
+     "value": 153.85,
+     "period": "52w",
+     "source": "stockanalysis.com/quote/sto/NDA.SE",
+     "asOf": "2026-10-21",
+     "note": ""
     },
     "sharesOutstanding": {
      "value": null,
@@ -3746,25 +3787,25 @@
    "retrievedAt": "2026-11-13T09:00:00+01:00",
    "facts": {
     "price": {
-     "value": 285.95,
+     "value": 264.5,
      "period": "close",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "stockanalysis.com/quote/cph/NOVO.B",
+     "asOf": "2026-11-20",
+     "note": "previous 285.95 (2026-11-16)"
     },
     "high52w": {
-     "value": null,
-     "period": "",
-     "source": "",
-     "asOf": "2026-11-13",
-     "note": "unavailable. Context: share fell ~17-18% on 4 Feb 2026 on guidance for a 2026 sales decline."
+     "value": 409.95,
+     "period": "52w",
+     "source": "stockanalysis.com/quote/cph/NOVO.B",
+     "asOf": "2026-11-20",
+     "note": ""
     },
     "low52w": {
-     "value": null,
-     "period": "",
-     "source": "",
-     "asOf": "2026-11-13",
-     "note": "unavailable"
+     "value": 224.25,
+     "period": "52w",
+     "source": "stockanalysis.com/quote/cph/NOVO.B",
+     "asOf": "2026-11-20",
+     "note": ""
     },
     "sharesOutstanding": {
      "value": 4420,
@@ -4759,11 +4800,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 415.8,
-     "period": "close 2026-11-12",
-     "source": "halo-technologies.com/markets/shares/swx/ro",
-     "asOf": "2026-11-12",
-     "note": "CHF. Cross-check: cash.ch 2026-10-20 quoted 385.50 (intraday 396.50); marketscreener market cap CHF 325bn consistent with about 410. Halo page is for ticker 'RO' (Roche Holding Ltd) with about 784m-share market cap, i.e. Genussschein-equivalent; not separately confirmed for ROG line."
+     "value": 412.8,
+     "period": "close",
+     "source": "stockanalysis.com/quote/swx/RO/history",
+     "asOf": "2026-11-27",
+     "note": "CHF. stockanalysis SWX:RO line (same line as the previous halo-technologies RO quote); previous 415.8 (2026-11-12). Class label not shown on page."
     },
     "high52w": {
      "value": 415.8,
@@ -6285,25 +6326,25 @@
    "businessSummary": "North America's largest collector and landfill operator of solid waste, plus recycling, renewable gas and (since the Nov 2024 Stericycle acquisition) medical and secure-information waste services.",
    "facts": {
     "price": {
-     "value": 243.83,
+     "value": 239.63,
      "period": "close",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "stockanalysis.com/stocks/wm",
+     "asOf": "2026-11-20",
+     "note": "previous 243.83 (2026-11-16)"
     },
     "high52w": {
      "value": 248.13,
-     "period": "52 weeks to 2026-11-06",
-     "source": "https://stockanalysis.com/stocks/wm/",
-     "asOf": "2026-11-06",
-     "note": "USD."
+     "period": "52w",
+     "source": "stockanalysis.com/stocks/wm",
+     "asOf": "2026-11-20",
+     "note": ""
     },
     "low52w": {
-     "value": 197.47,
-     "period": "52 weeks to 2026-11-06",
-     "source": "https://stockanalysis.com/stocks/wm/",
-     "asOf": "2026-11-06",
-     "note": "USD."
+     "value": 200.58,
+     "period": "52w",
+     "source": "stockanalysis.com/stocks/wm",
+     "asOf": "2026-11-20",
+     "note": ""
     },
     "sharesOutstanding": {
      "value": 397.7,

@@ -15,18 +15,18 @@
       "note": ""
     },
     "high52w": {
-      "value": null,
-      "period": "n/a",
-      "source": "",
-      "asOf": "2026-11-13",
-      "note": "unavailable; stockanalysis 52w change -3.22%"
+      "value": 365.4,
+      "period": "52w",
+      "source": "stockanalysis.com/quote/sto/ADDT.B",
+      "asOf": "2026-10-23",
+      "note": ""
     },
     "low52w": {
-      "value": null,
-      "period": "n/a",
-      "source": "",
-      "asOf": "2026-11-13",
-      "note": "unavailable"
+      "value": 283.2,
+      "period": "52w",
+      "source": "stockanalysis.com/quote/sto/ADDT.B",
+      "asOf": "2026-10-23",
+      "note": ""
     },
     "sharesOutstanding": {
       "value": 270.08,
