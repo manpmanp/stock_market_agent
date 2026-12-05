@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T09:00:00+01:00",
   "facts": {
     "price": {
-      "value": 264.5,
+      "value": 286.2,
       "period": "close",
-      "source": "stockanalysis.com/quote/cph/NOVO.B",
-      "asOf": "2026-11-20",
-      "note": "previous 285.95 (2026-11-16)"
+      "source": "uk.marketscreener.com/quote/stock/NOVO-NORDISK-A-S-1412980/quotes",
+      "asOf": "2026-12-04",
+      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
       "value": 409.95,
@@ -320,7 +320,7 @@
     "competitive": "weakening",
     "method": "Next-12m adjusted EPS x justified P/E. Basis DKK 21.0 = provider forward EPS about 21.3 (derived), trimmed for US price resets in 2027. Trailing P/E 10.7 flattered by a one-off 340B reversal, not used.",
     "metricBasis": "EPS adjusted, forward (provider-derived, trimmed)",
-    "basisValue": 21.0,
+    "basisValue": 21,
     "forwardDividendYield": 0.043,
     "qualityTier": "B",
     "role": "Value Recovery",

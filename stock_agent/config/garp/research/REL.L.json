@@ -8,11 +8,11 @@
   "businessSummary": "Global information-based analytics and decision tools: Risk (LexisNexis Risk Solutions), Scientific, Technical & Medical (Elsevier), Legal (LexisNexis Legal & Professional) and Exhibitions (RX). All price and per-share figures in pence (GBp); monetary amounts in GBP millions.",
   "facts": {
     "price": {
-      "value": 3085,
+      "value": 3100,
       "period": "close",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
-      "note": ""
+      "source": "marketscreener.com/quote/stock/RELX-PLC-9590187/quotes",
+      "asOf": "2026-11-27",
+      "note": "GBX; latest found.Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
       "value": 3448.5,
@@ -127,7 +127,7 @@
       "note": "Provider 53.4%; basis (reported EPS) not stated. On adjusted EPS 128.5p: 67.5/128.5 = 52.5%."
     },
     "netDebtToEbitda": {
-      "value": 2.0,
+      "value": 2,
       "period": "FY2025 (company)",
       "source": "https://www.relx.com/media/press-releases/year-2026/relx-2025-results",
       "asOf": "2026-02-12",
@@ -252,7 +252,7 @@
     "scenarios": {
       "bear": {
         "prob": 0.3,
-        "fairValue": 2919.0,
+        "fairValue": 2919,
         "epsCagr5y": 0.05,
         "exitPe5y": 20,
         "note": "Generative AI erodes pricing in legal and risk data; multiple stays compressed. Justified multiple 20x on next-12m 145.95.",

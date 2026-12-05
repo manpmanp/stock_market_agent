@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-28T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 63.45,
+      "value": 62.5,
       "period": "close",
-      "source": "debelegger.nl/en/stock/EKTA-B.ST",
-      "asOf": "2026-11-16",
-      "note": "Latest verified SEK close found. Investing.com (2026-11-25, Q2 day) quotes 63.35 after +2.84% but labels it with a dollar sign (currency unclear). Nordnet shows 61.90 undated. Close of 2026-11-27 NOT found."
+      "source": "uk.marketscreener.com/quote/stock/ELEKTA-AB-6491415 (quotes table)",
+      "asOf": "2026-11-18",
+      "note": "Latest final close found; newer quotes not retrievable this run.Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
       "value": 66.7,
@@ -181,8 +181,8 @@
         "Q2_2026_27": {
           "gross": null,
           "change_cc": 0.03,
-          "bookToBill": 1.0,
-          "prior_bookToBill": 1.0,
+          "bookToBill": 1,
+          "prior_bookToBill": 1,
           "H1_bookToBill": 1.05,
           "H1_prior_bookToBill": 1.03,
           "source": "https://www.inderes.fi/en/releases/second-quarter-august-october-202627",
@@ -374,7 +374,7 @@
       "bear": {
         "prob": 0.35,
         "fairValue": 41.25,
-        "epsCagr5y": 0.0,
+        "epsCagr5y": 0,
         "exitPe5y": 11,
         "note": "Orders stay weak, guidance missed, dividend cut. Justified multiple 11x on next-12m 3.75.",
         "epsCagr10y": 0.01,

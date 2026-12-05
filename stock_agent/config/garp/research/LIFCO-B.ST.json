@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 291.6,
+      "value": 285.6,
       "period": "close",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
-      "note": ""
+      "source": "tipranks.com/stocks/se:lifco.b/historical-prices",
+      "asOf": "2026-12-01",
+      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
       "value": 388.2,
@@ -204,7 +204,7 @@
         "revenue": 28251,
         "ebit": 5225,
         "ebitMargin": 0.1849,
-        "eps": 8.0,
+        "eps": 8,
         "fcf": 4622,
         "source": "https://stockanalysis.com/quote/sto/LIFCO.B/financials/"
       },

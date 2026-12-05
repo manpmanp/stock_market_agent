@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 397.3,
+      "value": 395.7,
       "period": "close",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
-      "note": ""
+      "source": "tipranks.com/stocks/se:assa.b/historical-prices",
+      "asOf": "2026-11-27",
+      "note": "Latest close found; Dec quotes not retrievable this run.Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
       "value": 403.9,

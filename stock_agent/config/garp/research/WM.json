@@ -8,11 +8,11 @@
   "businessSummary": "North America's largest collector and landfill operator of solid waste, plus recycling, renewable gas and (since the Nov 2024 Stericycle acquisition) medical and secure-information waste services.",
   "facts": {
     "price": {
-      "value": 239.63,
+      "value": 242.16,
       "period": "close",
-      "source": "stockanalysis.com/stocks/wm",
-      "asOf": "2026-11-20",
-      "note": "previous 243.83 (2026-11-16)"
+      "source": "tipranks.com/stocks/wm/historical-prices",
+      "asOf": "2026-12-01",
+      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
       "value": 248.13,

@@ -8,24 +8,24 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 192.15,
+      "value": 194.65,
       "period": "close",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
-      "note": ""
+      "source": "marketscreener.com/quote/stock/ATLAS-COPCO-AB-43306890 (quotes table)",
+      "asOf": "2026-12-04",
+      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
       "value": 214.1,
       "period": "52w",
-      "source": "stockanalysis.com/quote/sto/ATCO.A",
-      "asOf": "2026-10-23",
+      "source": "marketscreener 1-year extremes",
+      "asOf": "2026-12-04",
       "note": ""
     },
     "low52w": {
-      "value": 149.45,
+      "value": 153.45,
       "period": "52w",
-      "source": "stockanalysis.com/quote/sto/ATCO.A",
-      "asOf": "2026-10-23",
+      "source": "marketscreener 1-year extremes",
+      "asOf": "2026-12-04",
       "note": ""
     },
     "sharesOutstanding": {
@@ -106,7 +106,7 @@
       "note": "26,906 / 861,500"
     },
     "dividendPerShare": {
-      "value": 3.0,
+      "value": 3,
       "period": "FY2025",
       "source": "stockanalysis.com/statistics",
       "asOf": "2026-10-20",
@@ -227,16 +227,16 @@
       "source": "no source retrieved"
     },
     "consensus": {
-      "rating": "buy (16 buy, 4 hold, 1 sell)",
-      "analysts": 20,
+      "rating": "BUY",
+      "analysts": 21,
       "buy": 16,
       "hold": 4,
       "sell": 1,
-      "targetAvg": 225.35,
+      "targetAvg": 228,
       "targetHigh": 260,
       "targetLow": 165,
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16"
+      "source": "marketscreener.com ATLAS-COPCO-AB-43306890",
+      "asOf": "2026-12-04"
     },
     "forwardEstimates": {
       "epsNextFY": null,

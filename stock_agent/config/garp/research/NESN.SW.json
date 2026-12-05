@@ -9,17 +9,17 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 88.27,
+      "value": 88.34,
       "period": "close",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
-      "note": ""
+      "source": "stockanalysis.com/quote/swx/nesn",
+      "asOf": "2026-12-04",
+      "note": "tipranks close 2026-12-02: 87.56.Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
-      "value": 87.54,
+      "value": 89,
       "period": "52 weeks",
-      "source": "halo-technologies.com/markets/shares/swx/nesn; twelvedata.com",
-      "asOf": "2026-11-12",
+      "source": "stockanalysis.com/quote/swx/nesn",
+      "asOf": "2026-12-04",
       "note": "CHF; price 87.72 is slightly above, so the true high is at least the current price."
     },
     "low52w": {
@@ -248,16 +248,16 @@
       "source": "unavailable"
     },
     "consensus": {
-      "rating": "buy (11 buy, 10 hold, 1 sell)",
+      "rating": "Buy",
       "analysts": 22,
       "buy": 11,
       "hold": 10,
       "sell": 1,
-      "targetAvg": 89.04,
+      "targetAvg": 89.21,
       "targetHigh": 100,
       "targetLow": 72,
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16"
+      "source": "stockanalysis.com/quote/swx/nesn",
+      "asOf": "2026-12-04"
     },
     "forwardEstimates": {
       "epsNextFY": 3.827,

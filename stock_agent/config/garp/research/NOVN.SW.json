@@ -9,11 +9,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 136.02,
+      "value": 130.76,
       "period": "close",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
-      "note": ""
+      "source": "tipranks.com/stocks/ch:novn/historical-prices",
+      "asOf": "2026-12-03",
+      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
       "value": 135.22,
@@ -278,7 +278,7 @@
       "bear": {
         "prob": 0.25,
         "fairValue": 106.6,
-        "epsCagr5y": 0.0,
+        "epsCagr5y": 0,
         "exitPe5y": 13,
         "note": "Entresto erosion and pipeline misses offset growth drivers. Justified multiple 13x on next-12m 8.20.",
         "epsCagr10y": 0.02,

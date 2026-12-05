@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 140.5,
+      "value": 143.5,
       "period": "close",
-      "source": "fact check quote",
-      "asOf": "2026-11-12",
-      "note": "Stale 23 Oct price replaced (was 138.2; fact check config/garp/checks/2026-11-13.md)"
+      "source": "stockanalysis.com/quote/sto/SWEC.B; tipranks se:swec.b",
+      "asOf": "2026-11-16",
+      "note": "Latest close found; newer quotes not retrievable this run.Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
       "value": 179.8,
@@ -22,7 +22,7 @@
       "note": "As of early Oct (was None; fact check config/garp/checks/2026-11-13.md)"
     },
     "low52w": {
-      "value": 122.0,
+      "value": 122,
       "period": "52w",
       "source": "fact check",
       "asOf": "2026-10",
@@ -57,7 +57,7 @@
       "note": "With stockanalysis net debt: 56,430."
     },
     "peTrailing": {
-      "value": 21.0,
+      "value": 21,
       "period": "TTM Sep 2026",
       "source": "derived: 138.20 / EPS 6.58",
       "asOf": "2026-10-23",

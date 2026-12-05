@@ -8,11 +8,11 @@
   "businessSummary": "Dutch professional-information and expert-solutions group: UpToDate and clinical decision support, CCH tax software, legal and regulatory content/software, compliance (CT Corporation), and CCH Tagetik/ESG. 85% recurring revenue; North America 63% of revenue.",
   "facts": {
     "price": {
-      "value": 89.5,
-      "period": "close 2026-11-12",
-      "source": "https://www.debelegger.nl/en/stock/WKL.AS",
-      "asOf": "2026-11-12",
-      "note": "EUR."
+      "value": 91.94,
+      "period": "close",
+      "source": "tradingeconomics.com/wkl:na",
+      "asOf": "2026-12-04",
+      "note": "Single source.Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
       "value": 93.38,
@@ -127,7 +127,7 @@
       "note": "CONFLICT: provider 42.6% (stockanalysis), debelegger 79.4% (likely on reported EPS)."
     },
     "netDebtToEbitda": {
-      "value": 2.0,
+      "value": 2,
       "period": "2026-09-30 (company)",
       "source": "https://www.ideal-investisseur.fr/en/stock-news/wolters-kluwer-6-organic-growth-over-nine-months-annual-targets-confirmed/28591.html",
       "asOf": "2026-11-04",

@@ -8,17 +8,17 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 267.6,
+      "value": 272.6,
       "period": "close",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
-      "note": ""
+      "source": "tipranks.com/stocks/se:indt/historical-prices",
+      "asOf": "2026-12-03",
+      "note": "52w high per marketscreener 277.8 (1-year extremes).Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
-      "value": 272.2,
+      "value": 277.8,
       "period": "52w",
-      "source": "stockanalysis.com/quote/sto/INDT",
-      "asOf": "2026-10-23",
+      "source": "marketscreener 1-year extremes",
+      "asOf": "2026-11-26",
       "note": ""
     },
     "low52w": {
@@ -318,7 +318,7 @@
     "competitive": "stable",
     "method": "Next-12m EPS x justified P/E. Basis 2026E EPS 8.0 (TTM 7.36, Q3 EPS 2.21, recovery under way; lead estimate). Historical multiple ranges not verified by agents; justified multiples are lead estimates.",
     "metricBasis": "EPS reported, 2026E (lead estimate)",
-    "basisValue": 8.0,
+    "basisValue": 8,
     "forwardDividendYield": 0.012,
     "qualityTier": "B",
     "role": null,

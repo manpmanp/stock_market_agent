@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 286.5,
+      "value": 275.4,
       "period": "close",
-      "source": "stockanalysis.com/quote/sto/AXFO",
-      "asOf": "2026-11-16",
-      "note": ""
+      "source": "tipranks.com/stocks/se:axfo/historical-prices",
+      "asOf": "2026-12-03",
+      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
       "value": null,
@@ -57,7 +57,7 @@
       "note": "EV excl. leases = 62,010 (59,040 + 2,970)."
     },
     "peTrailing": {
-      "value": 24.0,
+      "value": 24,
       "period": "TTM Sep 2026",
       "source": "derived: 273.50 / EPS 11.38",
       "asOf": "2026-10-19",
@@ -106,7 +106,7 @@
       "note": "Pre-lease yield 7.4%. Dividends paid 9M26 1,943."
     },
     "dividendPerShare": {
-      "value": 9.0,
+      "value": 9,
       "period": "FY2025 (paid 2026 in two instalments)",
       "source": "Axfood Q1 2026 / Q3 2026 reports",
       "asOf": "2026-10-22",

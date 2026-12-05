@@ -9,18 +9,18 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 88.51,
+      "value": 100.44,
       "period": "close",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
-      "note": ""
+      "source": "tipranks.com/stocks/fr:san/historical-prices",
+      "asOf": "2026-12-03",
+      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
-      "value": 90.79,
+      "value": 100.44,
       "period": "52 weeks",
       "source": "twelvedata.com/markets/390210/stock/euronext/san/statistics",
-      "asOf": "2026-11-11",
-      "note": "EUR."
+      "asOf": "2026-12-03",
+      "note": "Raised to latest close, which exceeds prior recorded high."
     },
     "low52w": {
       "value": 69.75,
@@ -86,7 +86,7 @@
       "note": "unavailable"
     },
     "evEbitdaTrailing": {
-      "value": 8.0,
+      "value": 8,
       "period": "TTM",
       "source": "stock-agent /decisions 2026-11-12 (7.999); twelvedata 8.00",
       "asOf": "2026-11-12",
@@ -254,7 +254,7 @@
     "competitive": "stable",
     "method": "Next-12m business EPS x justified P/E. Basis EUR 9.0 (provider forward P/E 9.35 implies about 9.26; trailing IFRS EPS distorted by impairments; lead estimate). Bear weighted 30% for Dupixent concentration. Historical multiple ranges not verified by agents; justified multiples are lead estimates.",
     "metricBasis": "EPS business (adjusted), forward (lead estimate)",
-    "basisValue": 9.0,
+    "basisValue": 9,
     "forwardDividendYield": 0.048,
     "qualityTier": "B",
     "role": "Value Recovery",
@@ -267,11 +267,11 @@
     "scenarios": {
       "bear": {
         "prob": 0.3,
-        "fairValue": 81.0,
-        "epsCagr5y": 0.0,
+        "fairValue": 81,
+        "epsCagr5y": 0,
         "exitPe5y": 9,
         "note": "Vaccines keep declining, pipeline disappoints, Dupixent peaks. Justified multiple 9x on next-12m 9.00.",
-        "epsCagr10y": 0.0,
+        "epsCagr10y": 0,
         "exitPe10y": 9
       },
       "base": {

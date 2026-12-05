@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 333.6,
+      "value": 340.6,
       "period": "close",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
-      "note": ""
+      "source": "tipranks.com/stocks/se:addt.b/historical-prices",
+      "asOf": "2026-12-03",
+      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
       "value": 365.4,
@@ -195,7 +195,7 @@
         "revenue": 21796,
         "ebit": 2769,
         "ebitMargin": 0.127,
-        "eps": 7.0,
+        "eps": 7,
         "fcf": 2538,
         "source": "https://stockanalysis.com/quote/sto/ADDT.B/financials/"
       },
@@ -272,7 +272,7 @@
     "competitive": "stable",
     "method": "Next-12m EPS x justified P/E per scenario. Basis FY2026/27E EPS 9.0 (rolling 12m 8.55, H1 4.40; lead estimate). Historical P/E range not verified by agents; justified multiples are lead estimates, not sourced.",
     "metricBasis": "EPS reported, FY2026/27E (lead estimate)",
-    "basisValue": 9.0,
+    "basisValue": 9,
     "forwardDividendYield": 0.011,
     "qualityTier": "A",
     "role": "Core Growth Engine",

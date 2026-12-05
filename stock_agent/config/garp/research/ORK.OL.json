@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T09:00:00+01:00",
   "facts": {
     "price": {
-      "value": 106.7,
+      "value": 105.4,
       "period": "close",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
-      "note": ""
+      "source": "ca.marketscreener.com/quote/stock/ORKLA-ASA-1413234/quotes",
+      "asOf": "2026-11-27",
+      "note": "Labelled \"Last\"; latest found.Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
       "value": 131.2,
@@ -22,7 +22,7 @@
       "note": "Single source (was None; fact check config/garp/checks/2026-11-13.md)"
     },
     "low52w": {
-      "value": 90.0,
+      "value": 90,
       "period": "52w",
       "source": "fact check",
       "asOf": "2026-11-12",
@@ -106,7 +106,7 @@
       "note": "Derived: 6,658 / ~100,880 = ~6.6% (provider showed 7.29% at the lower Oct price). Dividend NOK 6.00 x 962m = ~5.8bn, covered ~1.15x."
     },
     "dividendPerShare": {
-      "value": 6.0,
+      "value": 6,
       "period": "FY2025 (NOK): 4.00 ordinary + 2.00 additional",
       "source": "https://storage.mfn.se/ff70d0ac-55a8-424c-b15b-61c4759f69e3/q4-2025-external-report-final.pdf",
       "asOf": "2026-02-12",

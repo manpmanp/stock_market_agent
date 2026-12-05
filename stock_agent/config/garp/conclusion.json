@@ -1,20 +1,75 @@
 {
-  "asOf": "2026-11-13",
+  "asOf": "2026-12-05",
   "picks": [
-    { "category": "Top three overall", "ticker": "WKL.AS", "why": "Only stock in the buy zone: 28% below fair value, 85% recurring revenue, 7% FCF yield, guidance confirmed. Entry at or below EUR 99.", "risk": "AI disruption of professional information; same risk as RELX, so do not treat the two as diversification." },
-    { "category": "Top three overall", "ticker": "REL.L", "why": "Near entry (18% below fair value, entry 2,992p) with +7% underlying growth and a 0.27 beta.", "risk": "AI pricing pressure on legal and scientific data." },
-    { "category": "Top three overall", "ticker": "SAN.PA", "why": "Near entry (21% below fair value; strict entry EUR 76 under a 30% margin) with a 4.8% dividend and guidance upgraded.", "risk": "Dupixent concentration and declining vaccines." },
-    { "category": "Best defensive investment", "ticker": "ORK.OL", "why": "Beta 0.2, 5.7% dividend plus buyback, 13% below fair value. Entry NOK 84.", "risk": "Low ROIC; Capital Markets Day 1 Dec 2026." },
-    { "category": "Best risk-adjusted growth", "ticker": "SAP.DE", "why": "Cloud backlog +26% cc, net cash, 12%/yr expected return; 9% below fair value. Entry EUR 186.", "risk": "Near its 52-week high; AI agents could reduce application seats." },
-    { "category": "Most attractive undervalued company", "ticker": "WKL.AS", "why": "Largest discount among names with clean results and no red value-trap checks on fundamentals.", "risk": "52-week range conflicts between sources; verify the price before acting." },
-    { "category": "Best for 2-5 years", "ticker": "SAN.PA", "why": "Low multiple (about 9-10x forward) with re-rating potential as launches grow, plus dividend.", "risk": "Pipeline readouts." },
-    { "category": "Best for 5-10 years", "ticker": "REL.L", "why": "Long compounding record of high-margin subscription data; AI can widen its moat if it monetises its proprietary content.", "risk": "AI disruption scenario." }
+    {
+      "category": "Top three overall",
+      "ticker": "WKL.AS",
+      "why": "Only stock in the buy zone: 26% below fair value (EUR 91.94 on 4 Dec), 85% recurring revenue, 7% FCF yield, guidance confirmed. Entry at or below EUR 99.",
+      "risk": "AI disruption of professional information; same risk as RELX, so do not treat the two as diversification."
+    },
+    {
+      "category": "Top three overall",
+      "ticker": "REL.L",
+      "why": "Near entry (17% below fair value, entry 2,992p; 3,100p on 27 Nov) with +7% underlying growth and a 0.27 beta.",
+      "risk": "AI pricing pressure on legal and scientific data."
+    },
+    {
+      "category": "Top three overall",
+      "ticker": "SAP.DE",
+      "why": "Moved to near entry after a 12% fall: EUR 189 vs entry EUR 186, 18% below fair value. Cloud backlog +26% cc, net cash.",
+      "risk": "AI agents could reduce application seats; fundamentals not re-verified since 13 Nov (no new report)."
+    },
+    {
+      "category": "Best defensive investment",
+      "ticker": "ORK.OL",
+      "why": "Beta 0.2, 5.7% dividend plus buyback, 12% below fair value. Entry NOK 84.",
+      "risk": "Low ROIC; Capital Markets Day of 1 Dec 2026 not yet reflected in the research."
+    },
+    {
+      "category": "Best risk-adjusted growth",
+      "ticker": "SAP.DE",
+      "why": "Cloud backlog +26% cc, net cash; now 18% below fair value and just above the EUR 186 entry.",
+      "risk": "Price fell 12% in three weeks without a new report; check the reason before acting."
+    },
+    {
+      "category": "Most attractive undervalued company",
+      "ticker": "WKL.AS",
+      "why": "Largest discount among names with clean results and no red value-trap checks on fundamentals.",
+      "risk": "52-week range conflicts between sources; verify the price before acting."
+    },
+    {
+      "category": "Best for 2-5 years",
+      "ticker": "SAN.PA",
+      "why": "Low multiple with re-rating potential as launches grow, plus dividend. After a 13% rally to a 52-week high it is only 8% below fair value; wait for EUR 76 entry (30% margin).",
+      "risk": "Pipeline readouts."
+    },
+    {
+      "category": "Best for 5-10 years",
+      "ticker": "REL.L",
+      "why": "Long compounding record of high-margin subscription data; AI can widen its moat if it monetises its proprietary content.",
+      "risk": "AI disruption scenario."
+    }
   ],
   "watchNotBuy": [
-    { "ticker": "ROG.SW", "why": "Top-quality defensive, but at its 52-week high and 6% above fair value; entry about CHF 313." },
-    { "ticker": "INVE-B.ST", "why": "Trades at a premium to NAV; entry about SEK 335." },
-    { "ticker": "SWEC-B.ST", "why": "8% below fair value but needs SEK 107 for a 30% margin; organic growth slowing." },
-    { "ticker": "ASSA-B.ST", "why": "Quality compounder slightly above fair value; entry about SEK 304." },
-    { "ticker": "LIFCO-B.ST", "why": "Estimates being cut for the 2027 customer loss; entry about SEK 221." }
+    {
+      "ticker": "ROG.SW",
+      "why": "Top-quality defensive, but at its 52-week high and 6% above fair value; entry about CHF 313."
+    },
+    {
+      "ticker": "INVE-B.ST",
+      "why": "Trades at about fair value (premium to NAV); entry about SEK 335."
+    },
+    {
+      "ticker": "SWEC-B.ST",
+      "why": "6% below fair value but needs SEK 107 for a 30% margin; organic growth slowing."
+    },
+    {
+      "ticker": "ASSA-B.ST",
+      "why": "Quality compounder 4% above fair value; entry about SEK 304."
+    },
+    {
+      "ticker": "LIFCO-B.ST",
+      "why": "Back in the Nordic top 5 but 3% above fair value; estimates cut for the 2027 customer loss; entry about SEK 221."
+    }
   ]
 }

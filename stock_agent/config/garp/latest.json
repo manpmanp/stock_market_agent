@@ -1,5 +1,5 @@
 {
- "runAt": "2026-11-28T08:51:18Z",
+ "runAt": "2026-12-05T08:59:52Z",
  "title": "Defensive GARP research: top 5 Nordic and top 10 global",
  "files": [
   {
@@ -12,11 +12,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 333.6,
+     "value": 340.6,
      "period": "close",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "tipranks.com/stocks/se:addt.b/historical-prices",
+     "asOf": "2026-12-03",
+     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": 365.4,
@@ -331,11 +331,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 397.3,
+     "value": 395.7,
      "period": "close",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "tipranks.com/stocks/se:assa.b/historical-prices",
+     "asOf": "2026-11-27",
+     "note": "Latest close found; Dec quotes not retrievable this run.Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": 403.9,
@@ -650,24 +650,24 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 192.15,
+     "value": 194.65,
      "period": "close",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "marketscreener.com/quote/stock/ATLAS-COPCO-AB-43306890 (quotes table)",
+     "asOf": "2026-12-04",
+     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": 214.1,
      "period": "52w",
-     "source": "stockanalysis.com/quote/sto/ATCO.A",
-     "asOf": "2026-10-23",
+     "source": "marketscreener 1-year extremes",
+     "asOf": "2026-12-04",
      "note": ""
     },
     "low52w": {
-     "value": 149.45,
+     "value": 153.45,
      "period": "52w",
-     "source": "stockanalysis.com/quote/sto/ATCO.A",
-     "asOf": "2026-10-23",
+     "source": "marketscreener 1-year extremes",
+     "asOf": "2026-12-04",
      "note": ""
     },
     "sharesOutstanding": {
@@ -869,16 +869,16 @@
      "source": "no source retrieved"
     },
     "consensus": {
-     "rating": "buy (16 buy, 4 hold, 1 sell)",
-     "analysts": 20,
+     "rating": "BUY",
+     "analysts": 21,
      "buy": 16,
      "hold": 4,
      "sell": 1,
-     "targetAvg": 225.35,
+     "targetAvg": 228,
      "targetHigh": 260,
      "targetLow": 165,
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16"
+     "source": "marketscreener.com ATLAS-COPCO-AB-43306890",
+     "asOf": "2026-12-04"
     },
     "forwardEstimates": {
      "epsNextFY": null,
@@ -968,11 +968,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 286.5,
+     "value": 275.4,
      "period": "close",
-     "source": "stockanalysis.com/quote/sto/AXFO",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "tipranks.com/stocks/se:axfo/historical-prices",
+     "asOf": "2026-12-03",
+     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": null,
@@ -1306,11 +1306,11 @@
    "retrievedAt": "2026-11-28T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 63.45,
+     "value": 62.5,
      "period": "close",
-     "source": "debelegger.nl/en/stock/EKTA-B.ST",
-     "asOf": "2026-11-16",
-     "note": "Latest verified SEK close found. Investing.com (2026-11-25, Q2 day) quotes 63.35 after +2.84% but labels it with a dollar sign (currency unclear). Nordnet shows 61.90 undated. Close of 2026-11-27 NOT found."
+     "source": "uk.marketscreener.com/quote/stock/ELEKTA-AB-6491415 (quotes table)",
+     "asOf": "2026-11-18",
+     "note": "Latest final close found; newer quotes not retrievable this run.Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": 66.7,
@@ -1713,17 +1713,17 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 267.6,
+     "value": 272.6,
      "period": "close",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "tipranks.com/stocks/se:indt/historical-prices",
+     "asOf": "2026-12-03",
+     "note": "52w high per marketscreener 277.8 (1-year extremes).Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
-     "value": 272.2,
+     "value": 277.8,
      "period": "52w",
-     "source": "stockanalysis.com/quote/sto/INDT",
-     "asOf": "2026-10-23",
+     "source": "marketscreener 1-year extremes",
+     "asOf": "2026-11-26",
      "note": ""
     },
     "low52w": {
@@ -2078,11 +2078,11 @@
    "retrievedAt": "2026-11-13T09:00:00+01:00",
    "facts": {
     "price": {
-     "value": 437.05,
+     "value": 418.35,
      "period": "close",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "tipranks.com/stocks/se:inve.b/historical-prices",
+     "asOf": "2026-12-03",
+     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": 439.6,
@@ -2434,11 +2434,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 291.6,
+     "value": 285.6,
      "period": "close",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "tipranks.com/stocks/se:lifco.b/historical-prices",
+     "asOf": "2026-12-01",
+     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": 388.2,
@@ -2754,11 +2754,11 @@
    "retrievedAt": "2026-11-13T09:00:00+01:00",
    "facts": {
     "price": {
-     "value": 190.75,
+     "value": 181,
      "period": "close",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "tipranks.com/stocks/se:nda.se/technical-analysis",
+     "asOf": "2026-11-30",
+     "note": "Page dates partly inconsistent (data as of 2026-11-27, close labelled Nov 30).Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": 205,
@@ -3139,17 +3139,17 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 88.27,
+     "value": 88.34,
      "period": "close",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "stockanalysis.com/quote/swx/nesn",
+     "asOf": "2026-12-04",
+     "note": "tipranks close 2026-12-02: 87.56.Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
-     "value": 87.54,
+     "value": 89,
      "period": "52 weeks",
-     "source": "halo-technologies.com/markets/shares/swx/nesn; twelvedata.com",
-     "asOf": "2026-11-12",
+     "source": "stockanalysis.com/quote/swx/nesn",
+     "asOf": "2026-12-04",
      "note": "CHF; price 87.72 is slightly above, so the true high is at least the current price."
     },
     "low52w": {
@@ -3378,16 +3378,16 @@
      "source": "unavailable"
     },
     "consensus": {
-     "rating": "buy (11 buy, 10 hold, 1 sell)",
+     "rating": "Buy",
      "analysts": 22,
      "buy": 11,
      "hold": 10,
      "sell": 1,
-     "targetAvg": 89.04,
+     "targetAvg": 89.21,
      "targetHigh": 100,
      "targetLow": 72,
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16"
+     "source": "stockanalysis.com/quote/swx/nesn",
+     "asOf": "2026-12-04"
     },
     "forwardEstimates": {
      "epsNextFY": 3.827,
@@ -3477,11 +3477,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 136.02,
+     "value": 130.76,
      "period": "close",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "tipranks.com/stocks/ch:novn/historical-prices",
+     "asOf": "2026-12-03",
+     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": 135.22,
@@ -3787,11 +3787,11 @@
    "retrievedAt": "2026-11-13T09:00:00+01:00",
    "facts": {
     "price": {
-     "value": 264.5,
+     "value": 286.2,
      "period": "close",
-     "source": "stockanalysis.com/quote/cph/NOVO.B",
-     "asOf": "2026-11-20",
-     "note": "previous 285.95 (2026-11-16)"
+     "source": "uk.marketscreener.com/quote/stock/NOVO-NORDISK-A-S-1412980/quotes",
+     "asOf": "2026-12-04",
+     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": 409.95,
@@ -4154,11 +4154,11 @@
    "retrievedAt": "2026-11-13T09:00:00+01:00",
    "facts": {
     "price": {
-     "value": 106.7,
+     "value": 105.4,
      "period": "close",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "ca.marketscreener.com/quote/stock/ORKLA-ASA-1413234/quotes",
+     "asOf": "2026-11-27",
+     "note": "Labelled \"Last\"; latest found.Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": 131.2,
@@ -4513,11 +4513,11 @@
    "businessSummary": "Global information-based analytics and decision tools: Risk (LexisNexis Risk Solutions), Scientific, Technical & Medical (Elsevier), Legal (LexisNexis Legal & Professional) and Exhibitions (RX). All price and per-share figures in pence (GBp); monetary amounts in GBP millions.",
    "facts": {
     "price": {
-     "value": 3085,
+     "value": 3100,
      "period": "close",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "marketscreener.com/quote/stock/RELX-PLC-9590187/quotes",
+     "asOf": "2026-11-27",
+     "note": "GBX; latest found.Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": 3448.5,
@@ -5102,18 +5102,18 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 88.51,
+     "value": 100.44,
      "period": "close",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "tipranks.com/stocks/fr:san/historical-prices",
+     "asOf": "2026-12-03",
+     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
-     "value": 90.79,
+     "value": 100.44,
      "period": "52 weeks",
      "source": "twelvedata.com/markets/390210/stock/euronext/san/statistics",
-     "asOf": "2026-11-11",
-     "note": "EUR."
+     "asOf": "2026-12-03",
+     "note": "Raised to latest close, which exceeds prior recorded high."
     },
     "low52w": {
      "value": 69.75,
@@ -5402,11 +5402,11 @@
    "businessSummary": "Enterprise resource planning and business applications (S/4HANA Cloud, Business Technology Platform, SuccessFactors, Ariba, Concur). Cloud now the large majority of revenue; 113,076 FTE at 2026-09-30.",
    "facts": {
     "price": {
-     "value": 214.35,
+     "value": 189.08,
      "period": "close",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
-     "note": ""
+     "source": "tipranks.com/stocks/de:sap/historical-prices",
+     "asOf": "2026-12-02",
+     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": 219.65,
@@ -5681,11 +5681,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 140.5,
+     "value": 143.5,
      "period": "close",
-     "source": "fact check quote",
-     "asOf": "2026-11-12",
-     "note": "Stale 23 Oct price replaced (was 138.2; fact check config/garp/checks/2026-11-13.md)"
+     "source": "stockanalysis.com/quote/sto/SWEC.B; tipranks se:swec.b",
+     "asOf": "2026-11-16",
+     "note": "Latest close found; newer quotes not retrievable this run.Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": 179.8,
@@ -6036,11 +6036,11 @@
    "businessSummary": "Dutch professional-information and expert-solutions group: UpToDate and clinical decision support, CCH tax software, legal and regulatory content/software, compliance (CT Corporation), and CCH Tagetik/ESG. 85% recurring revenue; North America 63% of revenue.",
    "facts": {
     "price": {
-     "value": 89.5,
-     "period": "close 2026-11-12",
-     "source": "https://www.debelegger.nl/en/stock/WKL.AS",
-     "asOf": "2026-11-12",
-     "note": "EUR."
+     "value": 91.94,
+     "period": "close",
+     "source": "tradingeconomics.com/wkl:na",
+     "asOf": "2026-12-04",
+     "note": "Single source.Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": 93.38,
@@ -6326,11 +6326,11 @@
    "businessSummary": "North America's largest collector and landfill operator of solid waste, plus recycling, renewable gas and (since the Nov 2024 Stericycle acquisition) medical and secure-information waste services.",
    "facts": {
     "price": {
-     "value": 239.63,
+     "value": 242.16,
      "period": "close",
-     "source": "stockanalysis.com/stocks/wm",
-     "asOf": "2026-11-20",
-     "note": "previous 243.83 (2026-11-16)"
+     "source": "tipranks.com/stocks/wm/historical-prices",
+     "asOf": "2026-12-01",
+     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
      "value": 248.13,
@@ -6607,37 +6607,37 @@
   }
  ],
  "conclusion": {
-  "asOf": "2026-11-13",
+  "asOf": "2026-12-05",
   "picks": [
    {
     "category": "Top three overall",
     "ticker": "WKL.AS",
-    "why": "Only stock in the buy zone: 28% below fair value, 85% recurring revenue, 7% FCF yield, guidance confirmed. Entry at or below EUR 99.",
+    "why": "Only stock in the buy zone: 26% below fair value (EUR 91.94 on 4 Dec), 85% recurring revenue, 7% FCF yield, guidance confirmed. Entry at or below EUR 99.",
     "risk": "AI disruption of professional information; same risk as RELX, so do not treat the two as diversification."
    },
    {
     "category": "Top three overall",
     "ticker": "REL.L",
-    "why": "Near entry (18% below fair value, entry 2,992p) with +7% underlying growth and a 0.27 beta.",
+    "why": "Near entry (17% below fair value, entry 2,992p; 3,100p on 27 Nov) with +7% underlying growth and a 0.27 beta.",
     "risk": "AI pricing pressure on legal and scientific data."
    },
    {
     "category": "Top three overall",
-    "ticker": "SAN.PA",
-    "why": "Near entry (21% below fair value; strict entry EUR 76 under a 30% margin) with a 4.8% dividend and guidance upgraded.",
-    "risk": "Dupixent concentration and declining vaccines."
+    "ticker": "SAP.DE",
+    "why": "Moved to near entry after a 12% fall: EUR 189 vs entry EUR 186, 18% below fair value. Cloud backlog +26% cc, net cash.",
+    "risk": "AI agents could reduce application seats; fundamentals not re-verified since 13 Nov (no new report)."
    },
    {
     "category": "Best defensive investment",
     "ticker": "ORK.OL",
-    "why": "Beta 0.2, 5.7% dividend plus buyback, 13% below fair value. Entry NOK 84.",
-    "risk": "Low ROIC; Capital Markets Day 1 Dec 2026."
+    "why": "Beta 0.2, 5.7% dividend plus buyback, 12% below fair value. Entry NOK 84.",
+    "risk": "Low ROIC; Capital Markets Day of 1 Dec 2026 not yet reflected in the research."
    },
    {
     "category": "Best risk-adjusted growth",
     "ticker": "SAP.DE",
-    "why": "Cloud backlog +26% cc, net cash, 12%/yr expected return; 9% below fair value. Entry EUR 186.",
-    "risk": "Near its 52-week high; AI agents could reduce application seats."
+    "why": "Cloud backlog +26% cc, net cash; now 18% below fair value and just above the EUR 186 entry.",
+    "risk": "Price fell 12% in three weeks without a new report; check the reason before acting."
    },
    {
     "category": "Most attractive undervalued company",
@@ -6648,7 +6648,7 @@
    {
     "category": "Best for 2-5 years",
     "ticker": "SAN.PA",
-    "why": "Low multiple (about 9-10x forward) with re-rating potential as launches grow, plus dividend.",
+    "why": "Low multiple with re-rating potential as launches grow, plus dividend. After a 13% rally to a 52-week high it is only 8% below fair value; wait for EUR 76 entry (30% margin).",
     "risk": "Pipeline readouts."
    },
    {
@@ -6665,19 +6665,19 @@
    },
    {
     "ticker": "INVE-B.ST",
-    "why": "Trades at a premium to NAV; entry about SEK 335."
+    "why": "Trades at about fair value (premium to NAV); entry about SEK 335."
    },
    {
     "ticker": "SWEC-B.ST",
-    "why": "8% below fair value but needs SEK 107 for a 30% margin; organic growth slowing."
+    "why": "6% below fair value but needs SEK 107 for a 30% margin; organic growth slowing."
    },
    {
     "ticker": "ASSA-B.ST",
-    "why": "Quality compounder slightly above fair value; entry about SEK 304."
+    "why": "Quality compounder 4% above fair value; entry about SEK 304."
    },
    {
     "ticker": "LIFCO-B.ST",
-    "why": "Estimates being cut for the 2027 customer loss; entry about SEK 221."
+    "why": "Back in the Nordic top 5 but 3% above fair value; estimates cut for the 2027 customer loss; entry about SEK 221."
    }
   ]
  }

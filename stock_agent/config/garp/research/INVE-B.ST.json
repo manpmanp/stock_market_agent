@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T09:00:00+01:00",
   "facts": {
     "price": {
-      "value": 437.05,
+      "value": 418.35,
       "period": "close",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
-      "note": ""
+      "source": "tipranks.com/stocks/se:inve.b/historical-prices",
+      "asOf": "2026-12-03",
+      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
     },
     "high52w": {
       "value": 439.6,
@@ -323,7 +323,7 @@
       "bear": {
         "prob": 0.25,
         "fairValue": 349.35,
-        "epsCagr5y": 0.0,
+        "epsCagr5y": 0,
         "exitPe5y": 0.9,
         "note": "Equity market fall, premium reverts to a discount. Justified multiple 0.85x on next-12m 411.00.",
         "epsCagr10y": 0.04,
@@ -342,10 +342,10 @@
         "prob": 0.25,
         "fairValue": 483.34,
         "epsCagr5y": 0.12,
-        "exitPe5y": 1.0,
+        "exitPe5y": 1,
         "note": "Strong listed holdings and Patricia Industries growth. Justified multiple 1.05x on next-12m 460.32.",
         "epsCagr10y": 0.1,
-        "exitPe10y": 1.0
+        "exitPe10y": 1
       }
     },
     "whyItFits": "Owner of high-quality Nordic franchises (Atlas Copco, ABB, AstraZeneca, Patricia Industries) with loan-to-value 1.8% and a long NAV-compounding record.",
