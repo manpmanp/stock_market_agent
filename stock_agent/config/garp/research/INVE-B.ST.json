@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T09:00:00+01:00",
   "facts": {
     "price": {
-      "value": 418.35,
+      "value": 418.05,
       "period": "close",
-      "source": "tipranks.com/stocks/se:inve.b/historical-prices",
-      "asOf": "2026-12-03",
-      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-04",
+      "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
       "value": 439.6,
@@ -155,10 +155,10 @@
       "note": "not applicable (holding company); see NAV total return"
     },
     "beta5y": {
-      "value": 0.811,
+      "value": 0.808,
       "period": "5y",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06",
       "note": "Provider figure (stockanalysis showed 0.77 on an undated page)."
     },
     "sectorMetrics": {
@@ -265,7 +265,7 @@
       "source": "unavailable; for a holding company use history of premium/discount to NAV (not retrieved)"
     },
     "consensus": {
-      "rating": "none (1 buy, 3 hold, 1 sell)",
+      "rating": "none",
       "analysts": 4,
       "buy": 1,
       "hold": 3,
@@ -273,8 +273,8 @@
       "targetAvg": 416,
       "targetHigh": 465,
       "targetLow": 337,
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16"
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06"
     },
     "forwardEstimates": {
       "epsNextFY": null,

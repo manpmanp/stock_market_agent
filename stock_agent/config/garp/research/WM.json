@@ -8,11 +8,11 @@
   "businessSummary": "North America's largest collector and landfill operator of solid waste, plus recycling, renewable gas and (since the Nov 2024 Stericycle acquisition) medical and secure-information waste services.",
   "facts": {
     "price": {
-      "value": 242.16,
+      "value": 244.42,
       "period": "close",
-      "source": "tipranks.com/stocks/wm/historical-prices",
-      "asOf": "2026-12-01",
-      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-04",
+      "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
       "value": 248.13,
@@ -155,10 +155,10 @@
       "note": "unavailable"
     },
     "beta5y": {
-      "value": 0.386,
+      "value": 0.367,
       "period": "5Y",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06",
       "note": ""
     },
     "sectorMetrics": {
@@ -197,16 +197,16 @@
       "source": "unavailable"
     },
     "consensus": {
-      "rating": "buy (19 buy, 9 hold, 0 sell)",
+      "rating": "buy",
       "analysts": 25,
       "buy": 19,
       "hold": 9,
       "sell": 0,
-      "targetAvg": 255.6,
-      "targetHigh": 283,
+      "targetAvg": 256.84,
+      "targetHigh": 285,
       "targetLow": 220,
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16"
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06"
     },
     "forwardEstimates": {
       "epsNextFY": null,

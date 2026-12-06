@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-05T08:59:52Z",
+ "runAt": "2026-12-06T15:29:10Z",
  "title": "Defensive GARP research: top 5 Nordic and top 10 global",
  "files": [
   {
@@ -12,11 +12,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 340.6,
+     "value": 339.2,
      "period": "close",
-     "source": "tipranks.com/stocks/se:addt.b/historical-prices",
-     "asOf": "2026-12-03",
-     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-04",
+     "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
      "value": 365.4,
@@ -159,10 +159,10 @@
      "note": ""
     },
     "beta5y": {
-     "value": 1.116,
+     "value": 1.073,
      "period": "5y",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": "stockanalysis 1.08"
     },
     "sectorMetrics": {},
@@ -231,7 +231,7 @@
      "source": "no source retrieved"
     },
     "consensus": {
-     "rating": "strong_buy (6 buy, 1 hold, 0 sell)",
+     "rating": "strong_buy",
      "analysts": 7,
      "buy": 6,
      "hold": 1,
@@ -239,8 +239,8 @@
      "targetAvg": 382.29,
      "targetHigh": 421,
      "targetLow": 340,
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16"
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06"
     },
     "forwardEstimates": {
      "epsNextFY": null,
@@ -331,18 +331,18 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 395.7,
+     "value": 410.5,
      "period": "close",
-     "source": "tipranks.com/stocks/se:assa.b/historical-prices",
-     "asOf": "2026-11-27",
-     "note": "Latest close found; Dec quotes not retrievable this run.Feed stock-agent /decisions unreachable this run (egress refused)."
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-04",
+     "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
-     "value": 403.9,
+     "value": 410.5,
      "period": "52w",
      "source": "fact check",
-     "asOf": "2026-11-12",
-     "note": " (was None; fact check config/garp/checks/2026-11-13.md)"
+     "asOf": "2026-12-04",
+     "note": "Raised to latest close, which exceeds prior recorded high."
     },
     "low52w": {
      "value": 314.2,
@@ -478,10 +478,10 @@
      "note": ""
     },
     "beta5y": {
-     "value": 0.837,
+     "value": 0.825,
      "period": "5y",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": "stockanalysis 0.82"
     },
     "sectorMetrics": {},
@@ -550,16 +550,16 @@
      "source": "no source retrieved"
     },
     "consensus": {
-     "rating": "buy (13 buy, 9 hold, 0 sell)",
-     "analysts": 22,
+     "rating": "buy",
+     "analysts": 21,
      "buy": 13,
      "hold": 9,
      "sell": 0,
-     "targetAvg": 415,
+     "targetAvg": 422.48,
      "targetHigh": 500,
      "targetLow": 345,
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16"
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06"
     },
     "forwardEstimates": {
      "epsNextFY": null,
@@ -650,11 +650,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 194.65,
+     "value": 194.4,
      "period": "close",
-     "source": "marketscreener.com/quote/stock/ATLAS-COPCO-AB-43306890 (quotes table)",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
      "asOf": "2026-12-04",
-     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+     "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
      "value": 214.1,
@@ -797,10 +797,10 @@
      "note": ""
     },
     "beta5y": {
-     "value": 1.074,
+     "value": 1.05,
      "period": "5y",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": "stockanalysis 1.07"
     },
     "sectorMetrics": {},
@@ -869,16 +869,16 @@
      "source": "no source retrieved"
     },
     "consensus": {
-     "rating": "BUY",
-     "analysts": 21,
+     "rating": "buy",
+     "analysts": 19,
      "buy": 16,
      "hold": 4,
      "sell": 1,
-     "targetAvg": 228,
+     "targetAvg": 227.74,
      "targetHigh": 260,
-     "targetLow": 165,
-     "source": "marketscreener.com ATLAS-COPCO-AB-43306890",
-     "asOf": "2026-12-04"
+     "targetLow": 155,
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06"
     },
     "forwardEstimates": {
      "epsNextFY": null,
@@ -1713,11 +1713,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 272.6,
+     "value": 275,
      "period": "close",
-     "source": "tipranks.com/stocks/se:indt/historical-prices",
-     "asOf": "2026-12-03",
-     "note": "52w high per marketscreener 277.8 (1-year extremes).Feed stock-agent /decisions unreachable this run (egress refused)."
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-04",
+     "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
      "value": 277.8,
@@ -1860,10 +1860,10 @@
      "note": ""
     },
     "beta5y": {
-     "value": 1.179,
+     "value": 1.161,
      "period": "5y",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": ""
     },
     "sectorMetrics": {
@@ -1980,7 +1980,7 @@
      "source": "not found in accessible sources"
     },
     "consensus": {
-     "rating": "buy (4 buy, 3 hold, 0 sell)",
+     "rating": "none",
      "analysts": 8,
      "buy": 4,
      "hold": 3,
@@ -1988,8 +1988,8 @@
      "targetAvg": 285.88,
      "targetHigh": 322,
      "targetLow": 260,
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16"
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06"
     },
     "forwardEstimates": {
      "epsNextFY": null,
@@ -2078,11 +2078,11 @@
    "retrievedAt": "2026-11-13T09:00:00+01:00",
    "facts": {
     "price": {
-     "value": 418.35,
+     "value": 418.05,
      "period": "close",
-     "source": "tipranks.com/stocks/se:inve.b/historical-prices",
-     "asOf": "2026-12-03",
-     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-04",
+     "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
      "value": 439.6,
@@ -2225,10 +2225,10 @@
      "note": "not applicable (holding company); see NAV total return"
     },
     "beta5y": {
-     "value": 0.811,
+     "value": 0.808,
      "period": "5y",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": "Provider figure (stockanalysis showed 0.77 on an undated page)."
     },
     "sectorMetrics": {
@@ -2335,7 +2335,7 @@
      "source": "unavailable; for a holding company use history of premium/discount to NAV (not retrieved)"
     },
     "consensus": {
-     "rating": "none (1 buy, 3 hold, 1 sell)",
+     "rating": "none",
      "analysts": 4,
      "buy": 1,
      "hold": 3,
@@ -2343,8 +2343,8 @@
      "targetAvg": 416,
      "targetHigh": 465,
      "targetLow": 337,
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16"
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06"
     },
     "forwardEstimates": {
      "epsNextFY": null,
@@ -2434,11 +2434,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 285.6,
+     "value": 294.2,
      "period": "close",
-     "source": "tipranks.com/stocks/se:lifco.b/historical-prices",
-     "asOf": "2026-12-01",
-     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-04",
+     "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
      "value": 388.2,
@@ -2581,10 +2581,10 @@
      "note": "company-reported; stockanalysis 19.46%"
     },
     "beta5y": {
-     "value": 1.161,
+     "value": 1.136,
      "period": "5y",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": "stockanalysis 1.13"
     },
     "sectorMetrics": {},
@@ -2653,16 +2653,16 @@
      "source": "no source retrieved"
     },
     "consensus": {
-     "rating": "buy (3 buy, 4 hold, 0 sell)",
+     "rating": "none",
      "analysts": 8,
      "buy": 3,
      "hold": 4,
      "sell": 0,
-     "targetAvg": 319.62,
+     "targetAvg": 319.63,
      "targetHigh": 350,
      "targetLow": 300,
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16"
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06"
     },
     "forwardEstimates": {
      "epsNextFY": null,
@@ -2754,11 +2754,11 @@
    "retrievedAt": "2026-11-13T09:00:00+01:00",
    "facts": {
     "price": {
-     "value": 181,
+     "value": 180,
      "period": "close",
-     "source": "tipranks.com/stocks/se:nda.se/technical-analysis",
-     "asOf": "2026-11-30",
-     "note": "Page dates partly inconsistent (data as of 2026-11-27, close labelled Nov 30).Feed stock-agent /decisions unreachable this run (egress refused)."
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-04",
+     "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
      "value": 205,
@@ -2901,10 +2901,10 @@
      "note": "Q3 2025: 15.8%. YTD 14.9% incl. / 15.5% excl. EUR 190m restructuring cost. FY2025 15.5%, FY2024 16.7%."
     },
     "beta5y": {
-     "value": 0.717,
+     "value": 0.7,
      "period": "5y",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": "Provider figure."
     },
     "sectorMetrics": {
@@ -3038,16 +3038,16 @@
      "source": "unavailable"
     },
     "consensus": {
-     "rating": "buy (6 buy, 3 hold, 1 sell)",
+     "rating": "buy",
      "analysts": 10,
      "buy": 6,
      "hold": 3,
      "sell": 1,
-     "targetAvg": 203.33,
-     "targetHigh": 233.96906,
-     "targetLow": 157.5101,
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16"
+     "targetAvg": 204.6,
+     "targetHigh": 236.84,
+     "targetLow": 159.44,
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06"
     },
     "forwardEstimates": {
      "epsNextFY": null,
@@ -3141,9 +3141,9 @@
     "price": {
      "value": 88.34,
      "period": "close",
-     "source": "stockanalysis.com/quote/swx/nesn",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
      "asOf": "2026-12-04",
-     "note": "tipranks close 2026-12-02: 87.56.Feed stock-agent /decisions unreachable this run (egress refused)."
+     "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
      "value": 89,
@@ -3288,8 +3288,8 @@
     "beta5y": {
      "value": 0.477,
      "period": "5y",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": "twelvedata 0.48."
     },
     "sectorMetrics": {
@@ -3378,7 +3378,7 @@
      "source": "unavailable"
     },
     "consensus": {
-     "rating": "Buy",
+     "rating": "buy",
      "analysts": 22,
      "buy": 11,
      "hold": 10,
@@ -3386,8 +3386,8 @@
      "targetAvg": 89.21,
      "targetHigh": 100,
      "targetLow": 72,
-     "source": "stockanalysis.com/quote/swx/nesn",
-     "asOf": "2026-12-04"
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06"
     },
     "forwardEstimates": {
      "epsNextFY": 3.827,
@@ -3477,11 +3477,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 130.76,
+     "value": 133.3,
      "period": "close",
-     "source": "tipranks.com/stocks/ch:novn/historical-prices",
-     "asOf": "2026-12-03",
-     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-04",
+     "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
      "value": 135.22,
@@ -3626,8 +3626,8 @@
     "beta5y": {
      "value": 0.453,
      "period": "5y",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": "Conflict: valueray shows TTM beta -0.218 (short window). twelvedata page appears partly stale."
     },
     "sectorMetrics": {
@@ -3689,16 +3689,16 @@
      "source": "unavailable"
     },
     "consensus": {
-     "rating": "hold (8 buy, 11 hold, 4 sell)",
+     "rating": "hold",
      "analysts": 22,
      "buy": 8,
      "hold": 11,
      "sell": 4,
-     "targetAvg": 129.24,
-     "targetHigh": 154.44301,
-     "targetLow": 102.431915,
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16"
+     "targetAvg": 128.5,
+     "targetHigh": 154.27,
+     "targetLow": 102.32,
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06"
     },
     "forwardEstimates": {
      "epsNextFY": null,
@@ -3789,9 +3789,9 @@
     "price": {
      "value": 286.2,
      "period": "close",
-     "source": "uk.marketscreener.com/quote/stock/NOVO-NORDISK-A-S-1412980/quotes",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
      "asOf": "2026-12-04",
-     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+     "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
      "value": 409.95,
@@ -3936,8 +3936,8 @@
     "beta5y": {
      "value": 0.368,
      "period": "5y",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": "Provider figure (stockanalysis 0.38)."
     },
     "sectorMetrics": {
@@ -4051,7 +4051,7 @@
      "source": "unavailable"
     },
     "consensus": {
-     "rating": "hold (5 buy, 15 hold, 6 sell)",
+     "rating": "hold",
      "analysts": 24,
      "buy": 5,
      "hold": 15,
@@ -4059,8 +4059,8 @@
      "targetAvg": 299.91,
      "targetHigh": 448,
      "targetLow": 221,
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16"
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06"
     },
     "forwardEstimates": {
      "epsNextFY": null,
@@ -4154,11 +4154,11 @@
    "retrievedAt": "2026-11-13T09:00:00+01:00",
    "facts": {
     "price": {
-     "value": 105.4,
+     "value": 110.7,
      "period": "close",
-     "source": "ca.marketscreener.com/quote/stock/ORKLA-ASA-1413234/quotes",
-     "asOf": "2026-11-27",
-     "note": "Labelled \"Last\"; latest found.Feed stock-agent /decisions unreachable this run (egress refused)."
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-04",
+     "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
      "value": 131.2,
@@ -4303,8 +4303,8 @@
     "beta5y": {
      "value": 0.198,
      "period": "5y",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": "Provider figure (0.20)."
     },
     "sectorMetrics": {
@@ -4412,16 +4412,16 @@
      "source": "unavailable"
     },
     "consensus": {
-     "rating": "hold (1 buy, 6 hold, 1 sell)",
+     "rating": "hold",
      "analysts": 8,
      "buy": 1,
      "hold": 6,
      "sell": 1,
-     "targetAvg": 110.25,
+     "targetAvg": 110.88,
      "targetHigh": 140,
-     "targetLow": 89,
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16"
+     "targetLow": 94,
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06"
     },
     "forwardEstimates": {
      "epsNextFY": null,
@@ -4513,11 +4513,11 @@
    "businessSummary": "Global information-based analytics and decision tools: Risk (LexisNexis Risk Solutions), Scientific, Technical & Medical (Elsevier), Legal (LexisNexis Legal & Professional) and Exhibitions (RX). All price and per-share figures in pence (GBp); monetary amounts in GBP millions.",
    "facts": {
     "price": {
-     "value": 3100,
+     "value": 3241,
      "period": "close",
-     "source": "marketscreener.com/quote/stock/RELX-PLC-9590187/quotes",
-     "asOf": "2026-11-27",
-     "note": "GBX; latest found.Feed stock-agent /decisions unreachable this run (egress refused)."
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-04",
+     "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
      "value": 3448.5,
@@ -4662,8 +4662,8 @@
     "beta5y": {
      "value": 0.27,
      "period": "5Y monthly",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": "stockanalysis 0.28; fool.com shows ~0."
     },
     "sectorMetrics": {
@@ -4702,16 +4702,16 @@
      "source": "unavailable"
     },
     "consensus": {
-     "rating": "buy (14 buy, 2 hold, 1 sell)",
+     "rating": "buy",
      "analysts": 17,
      "buy": 14,
      "hold": 2,
      "sell": 1,
-     "targetAvg": 3509.12,
+     "targetAvg": 3520.88,
      "targetHigh": 5070,
-     "targetLow": 2200,
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16"
+     "targetLow": 2400,
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06"
     },
     "forwardEstimates": {
      "epsNextFY": null,
@@ -5102,11 +5102,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 100.44,
+     "value": 99.63,
      "period": "close",
-     "source": "tipranks.com/stocks/fr:san/historical-prices",
-     "asOf": "2026-12-03",
-     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-04",
+     "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
      "value": 100.44,
@@ -5251,8 +5251,8 @@
     "beta5y": {
      "value": 0.256,
      "period": "5y",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": ""
     },
     "sectorMetrics": {
@@ -5305,16 +5305,16 @@
      "source": "unavailable"
     },
     "consensus": {
-     "rating": "buy (12 buy, 12 hold, 0 sell)",
-     "analysts": 23,
-     "buy": 12,
-     "hold": 12,
+     "rating": "buy",
+     "analysts": 21,
+     "buy": 14,
+     "hold": 8,
      "sell": 0,
-     "targetAvg": 96.36,
-     "targetHigh": 110,
-     "targetLow": 79,
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "targetAvg": 103.34,
+     "targetHigh": 125,
+     "targetLow": 85,
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": "3 strong buy + 9 buy, 12 hold, 0 sell (sums to 24 vs 23 stated)."
     },
     "forwardEstimates": {
@@ -5402,11 +5402,11 @@
    "businessSummary": "Enterprise resource planning and business applications (S/4HANA Cloud, Business Technology Platform, SuccessFactors, Ariba, Concur). Cloud now the large majority of revenue; 113,076 FTE at 2026-09-30.",
    "facts": {
     "price": {
-     "value": 189.08,
+     "value": 191.06,
      "period": "close",
-     "source": "tipranks.com/stocks/de:sap/historical-prices",
-     "asOf": "2026-12-02",
-     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-04",
+     "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
      "value": 219.65,
@@ -5549,10 +5549,10 @@
      "note": "Provider (ADR page)."
     },
     "beta5y": {
-     "value": 0.702,
+     "value": 0.728,
      "period": "5Y",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": "twelvedata 0.70; stockanalysis 0.76."
     },
     "sectorMetrics": {
@@ -5582,7 +5582,7 @@
      "source": "unavailable"
     },
     "consensus": {
-     "rating": "buy (24 buy, 5 hold, 0 sell)",
+     "rating": "buy",
      "analysts": 27,
      "buy": 24,
      "hold": 5,
@@ -5590,8 +5590,8 @@
      "targetAvg": 243.54,
      "targetHigh": 290,
      "targetLow": 198.84,
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16"
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06"
     },
     "forwardEstimates": {
      "epsNextFY": null,
@@ -6326,11 +6326,11 @@
    "businessSummary": "North America's largest collector and landfill operator of solid waste, plus recycling, renewable gas and (since the Nov 2024 Stericycle acquisition) medical and secure-information waste services.",
    "facts": {
     "price": {
-     "value": 242.16,
+     "value": 244.42,
      "period": "close",
-     "source": "tipranks.com/stocks/wm/historical-prices",
-     "asOf": "2026-12-01",
-     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-04",
+     "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
      "value": 248.13,
@@ -6473,10 +6473,10 @@
      "note": "unavailable"
     },
     "beta5y": {
-     "value": 0.386,
+     "value": 0.367,
      "period": "5Y",
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16",
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06",
      "note": ""
     },
     "sectorMetrics": {
@@ -6515,16 +6515,16 @@
      "source": "unavailable"
     },
     "consensus": {
-     "rating": "buy (19 buy, 9 hold, 0 sell)",
+     "rating": "buy",
      "analysts": 25,
      "buy": 19,
      "hold": 9,
      "sell": 0,
-     "targetAvg": 255.6,
-     "targetHigh": 283,
+     "targetAvg": 256.84,
+     "targetHigh": 285,
      "targetLow": 220,
-     "source": "stock-agent /decisions 2026-11-16 14:11:16",
-     "asOf": "2026-11-16"
+     "source": "stock-agent /decisions 2026-12-06 07:11:20",
+     "asOf": "2026-12-06"
     },
     "forwardEstimates": {
      "epsNextFY": null,
@@ -6607,7 +6607,7 @@
   }
  ],
  "conclusion": {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "picks": [
    {
     "category": "Top three overall",
@@ -6618,26 +6618,26 @@
    {
     "category": "Top three overall",
     "ticker": "REL.L",
-    "why": "Near entry (17% below fair value, entry 2,992p; 3,100p on 27 Nov) with +7% underlying growth and a 0.27 beta.",
+    "why": "Near entry (13% below fair value, entry 2,992p; 3,241p on 4 Dec) with +7% underlying growth and a 0.27 beta.",
     "risk": "AI pricing pressure on legal and scientific data."
    },
    {
     "category": "Top three overall",
     "ticker": "SAP.DE",
-    "why": "Moved to near entry after a 12% fall: EUR 189 vs entry EUR 186, 18% below fair value. Cloud backlog +26% cc, net cash.",
+    "why": "Moved to near entry after an 11% fall: EUR 191 vs entry EUR 186, 18% below fair value. Cloud backlog +26% cc, net cash.",
     "risk": "AI agents could reduce application seats; fundamentals not re-verified since 13 Nov (no new report)."
    },
    {
     "category": "Best defensive investment",
     "ticker": "ORK.OL",
-    "why": "Beta 0.2, 5.7% dividend plus buyback, 12% below fair value. Entry NOK 84.",
+    "why": "Beta 0.2, 5.7% dividend plus buyback, 8% below fair value. Entry NOK 84.",
     "risk": "Low ROIC; Capital Markets Day of 1 Dec 2026 not yet reflected in the research."
    },
    {
     "category": "Best risk-adjusted growth",
     "ticker": "SAP.DE",
     "why": "Cloud backlog +26% cc, net cash; now 18% below fair value and just above the EUR 186 entry.",
-    "risk": "Price fell 12% in three weeks without a new report; check the reason before acting."
+    "risk": "Price fell 11% in three weeks without a new report; check the reason before acting."
    },
    {
     "category": "Most attractive undervalued company",
@@ -6648,7 +6648,7 @@
    {
     "category": "Best for 2-5 years",
     "ticker": "SAN.PA",
-    "why": "Low multiple with re-rating potential as launches grow, plus dividend. After a 13% rally to a 52-week high it is only 8% below fair value; wait for EUR 76 entry (30% margin).",
+    "why": "Low multiple with re-rating potential as launches grow, plus dividend. After a 13% rally to a 52-week high it is only 9% below fair value; wait for EUR 76 entry (30% margin).",
     "risk": "Pipeline readouts."
    },
    {
@@ -6673,11 +6673,11 @@
    },
    {
     "ticker": "ASSA-B.ST",
-    "why": "Quality compounder 4% above fair value; entry about SEK 304."
+    "why": "Quality compounder 8% above fair value; entry about SEK 304."
    },
    {
     "ticker": "LIFCO-B.ST",
-    "why": "Back in the Nordic top 5 but 3% above fair value; estimates cut for the 2027 customer loss; entry about SEK 221."
+    "why": "Estimates being cut for the 2027 customer loss; 7% above fair value; entry about SEK 221."
    }
   ]
  }

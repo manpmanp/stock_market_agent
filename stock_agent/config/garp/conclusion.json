@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "picks": [
     {
       "category": "Top three overall",
@@ -10,26 +10,26 @@
     {
       "category": "Top three overall",
       "ticker": "REL.L",
-      "why": "Near entry (17% below fair value, entry 2,992p; 3,100p on 27 Nov) with +7% underlying growth and a 0.27 beta.",
+      "why": "Near entry (13% below fair value, entry 2,992p; 3,241p on 4 Dec) with +7% underlying growth and a 0.27 beta.",
       "risk": "AI pricing pressure on legal and scientific data."
     },
     {
       "category": "Top three overall",
       "ticker": "SAP.DE",
-      "why": "Moved to near entry after a 12% fall: EUR 189 vs entry EUR 186, 18% below fair value. Cloud backlog +26% cc, net cash.",
+      "why": "Moved to near entry after an 11% fall: EUR 191 vs entry EUR 186, 18% below fair value. Cloud backlog +26% cc, net cash.",
       "risk": "AI agents could reduce application seats; fundamentals not re-verified since 13 Nov (no new report)."
     },
     {
       "category": "Best defensive investment",
       "ticker": "ORK.OL",
-      "why": "Beta 0.2, 5.7% dividend plus buyback, 12% below fair value. Entry NOK 84.",
+      "why": "Beta 0.2, 5.7% dividend plus buyback, 8% below fair value. Entry NOK 84.",
       "risk": "Low ROIC; Capital Markets Day of 1 Dec 2026 not yet reflected in the research."
     },
     {
       "category": "Best risk-adjusted growth",
       "ticker": "SAP.DE",
       "why": "Cloud backlog +26% cc, net cash; now 18% below fair value and just above the EUR 186 entry.",
-      "risk": "Price fell 12% in three weeks without a new report; check the reason before acting."
+      "risk": "Price fell 11% in three weeks without a new report; check the reason before acting."
     },
     {
       "category": "Most attractive undervalued company",
@@ -40,7 +40,7 @@
     {
       "category": "Best for 2-5 years",
       "ticker": "SAN.PA",
-      "why": "Low multiple with re-rating potential as launches grow, plus dividend. After a 13% rally to a 52-week high it is only 8% below fair value; wait for EUR 76 entry (30% margin).",
+      "why": "Low multiple with re-rating potential as launches grow, plus dividend. After a 13% rally to a 52-week high it is only 9% below fair value; wait for EUR 76 entry (30% margin).",
       "risk": "Pipeline readouts."
     },
     {
@@ -65,11 +65,11 @@
     },
     {
       "ticker": "ASSA-B.ST",
-      "why": "Quality compounder 4% above fair value; entry about SEK 304."
+      "why": "Quality compounder 8% above fair value; entry about SEK 304."
     },
     {
       "ticker": "LIFCO-B.ST",
-      "why": "Back in the Nordic top 5 but 3% above fair value; estimates cut for the 2027 customer loss; entry about SEK 221."
+      "why": "Estimates being cut for the 2027 customer loss; 7% above fair value; entry about SEK 221."
     }
   ]
 }

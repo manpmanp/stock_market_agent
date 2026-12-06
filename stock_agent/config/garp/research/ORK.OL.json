@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T09:00:00+01:00",
   "facts": {
     "price": {
-      "value": 105.4,
+      "value": 110.7,
       "period": "close",
-      "source": "ca.marketscreener.com/quote/stock/ORKLA-ASA-1413234/quotes",
-      "asOf": "2026-11-27",
-      "note": "Labelled \"Last\"; latest found.Feed stock-agent /decisions unreachable this run (egress refused)."
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-04",
+      "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
       "value": 131.2,
@@ -157,8 +157,8 @@
     "beta5y": {
       "value": 0.198,
       "period": "5y",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06",
       "note": "Provider figure (0.20)."
     },
     "sectorMetrics": {
@@ -266,16 +266,16 @@
       "source": "unavailable"
     },
     "consensus": {
-      "rating": "hold (1 buy, 6 hold, 1 sell)",
+      "rating": "hold",
       "analysts": 8,
       "buy": 1,
       "hold": 6,
       "sell": 1,
-      "targetAvg": 110.25,
+      "targetAvg": 110.88,
       "targetHigh": 140,
-      "targetLow": 89,
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16"
+      "targetLow": 94,
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06"
     },
     "forwardEstimates": {
       "epsNextFY": null,

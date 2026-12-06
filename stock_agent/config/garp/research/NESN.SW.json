@@ -11,9 +11,9 @@
     "price": {
       "value": 88.34,
       "period": "close",
-      "source": "stockanalysis.com/quote/swx/nesn",
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
       "asOf": "2026-12-04",
-      "note": "tipranks close 2026-12-02: 87.56.Feed stock-agent /decisions unreachable this run (egress refused)."
+      "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
       "value": 89,
@@ -158,8 +158,8 @@
     "beta5y": {
       "value": 0.477,
       "period": "5y",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06",
       "note": "twelvedata 0.48."
     },
     "sectorMetrics": {
@@ -248,7 +248,7 @@
       "source": "unavailable"
     },
     "consensus": {
-      "rating": "Buy",
+      "rating": "buy",
       "analysts": 22,
       "buy": 11,
       "hold": 10,
@@ -256,8 +256,8 @@
       "targetAvg": 89.21,
       "targetHigh": 100,
       "targetLow": 72,
-      "source": "stockanalysis.com/quote/swx/nesn",
-      "asOf": "2026-12-04"
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06"
     },
     "forwardEstimates": {
       "epsNextFY": 3.827,

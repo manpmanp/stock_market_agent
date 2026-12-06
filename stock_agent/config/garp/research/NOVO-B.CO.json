@@ -10,9 +10,9 @@
     "price": {
       "value": 286.2,
       "period": "close",
-      "source": "uk.marketscreener.com/quote/stock/NOVO-NORDISK-A-S-1412980/quotes",
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
       "asOf": "2026-12-04",
-      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+      "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
       "value": 409.95,
@@ -157,8 +157,8 @@
     "beta5y": {
       "value": 0.368,
       "period": "5y",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06",
       "note": "Provider figure (stockanalysis 0.38)."
     },
     "sectorMetrics": {
@@ -272,7 +272,7 @@
       "source": "unavailable"
     },
     "consensus": {
-      "rating": "hold (5 buy, 15 hold, 6 sell)",
+      "rating": "hold",
       "analysts": 24,
       "buy": 5,
       "hold": 15,
@@ -280,8 +280,8 @@
       "targetAvg": 299.91,
       "targetHigh": 448,
       "targetLow": 221,
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16"
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06"
     },
     "forwardEstimates": {
       "epsNextFY": null,

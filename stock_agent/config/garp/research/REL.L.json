@@ -8,11 +8,11 @@
   "businessSummary": "Global information-based analytics and decision tools: Risk (LexisNexis Risk Solutions), Scientific, Technical & Medical (Elsevier), Legal (LexisNexis Legal & Professional) and Exhibitions (RX). All price and per-share figures in pence (GBp); monetary amounts in GBP millions.",
   "facts": {
     "price": {
-      "value": 3100,
+      "value": 3241,
       "period": "close",
-      "source": "marketscreener.com/quote/stock/RELX-PLC-9590187/quotes",
-      "asOf": "2026-11-27",
-      "note": "GBX; latest found.Feed stock-agent /decisions unreachable this run (egress refused)."
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-04",
+      "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
       "value": 3448.5,
@@ -157,8 +157,8 @@
     "beta5y": {
       "value": 0.27,
       "period": "5Y monthly",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06",
       "note": "stockanalysis 0.28; fool.com shows ~0."
     },
     "sectorMetrics": {
@@ -197,16 +197,16 @@
       "source": "unavailable"
     },
     "consensus": {
-      "rating": "buy (14 buy, 2 hold, 1 sell)",
+      "rating": "buy",
       "analysts": 17,
       "buy": 14,
       "hold": 2,
       "sell": 1,
-      "targetAvg": 3509.12,
+      "targetAvg": 3520.88,
       "targetHigh": 5070,
-      "targetLow": 2200,
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16"
+      "targetLow": 2400,
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06"
     },
     "forwardEstimates": {
       "epsNextFY": null,

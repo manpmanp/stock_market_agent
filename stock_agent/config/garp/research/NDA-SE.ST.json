@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T09:00:00+01:00",
   "facts": {
     "price": {
-      "value": 181,
+      "value": 180,
       "period": "close",
-      "source": "tipranks.com/stocks/se:nda.se/technical-analysis",
-      "asOf": "2026-11-30",
-      "note": "Page dates partly inconsistent (data as of 2026-11-27, close labelled Nov 30).Feed stock-agent /decisions unreachable this run (egress refused)."
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-04",
+      "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
       "value": 205,
@@ -155,10 +155,10 @@
       "note": "Q3 2025: 15.8%. YTD 14.9% incl. / 15.5% excl. EUR 190m restructuring cost. FY2025 15.5%, FY2024 16.7%."
     },
     "beta5y": {
-      "value": 0.717,
+      "value": 0.7,
       "period": "5y",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06",
       "note": "Provider figure."
     },
     "sectorMetrics": {
@@ -292,16 +292,16 @@
       "source": "unavailable"
     },
     "consensus": {
-      "rating": "buy (6 buy, 3 hold, 1 sell)",
+      "rating": "buy",
       "analysts": 10,
       "buy": 6,
       "hold": 3,
       "sell": 1,
-      "targetAvg": 203.33,
-      "targetHigh": 233.96906,
-      "targetLow": 157.5101,
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16"
+      "targetAvg": 204.6,
+      "targetHigh": 236.84,
+      "targetLow": 159.44,
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06"
     },
     "forwardEstimates": {
       "epsNextFY": null,

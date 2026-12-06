@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 285.6,
+      "value": 294.2,
       "period": "close",
-      "source": "tipranks.com/stocks/se:lifco.b/historical-prices",
-      "asOf": "2026-12-01",
-      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-04",
+      "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
       "value": 388.2,
@@ -155,10 +155,10 @@
       "note": "company-reported; stockanalysis 19.46%"
     },
     "beta5y": {
-      "value": 1.161,
+      "value": 1.136,
       "period": "5y",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06",
       "note": "stockanalysis 1.13"
     },
     "sectorMetrics": {},
@@ -227,16 +227,16 @@
       "source": "no source retrieved"
     },
     "consensus": {
-      "rating": "buy (3 buy, 4 hold, 0 sell)",
+      "rating": "none",
       "analysts": 8,
       "buy": 3,
       "hold": 4,
       "sell": 0,
-      "targetAvg": 319.62,
+      "targetAvg": 319.63,
       "targetHigh": 350,
       "targetLow": 300,
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16"
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06"
     },
     "forwardEstimates": {
       "epsNextFY": null,

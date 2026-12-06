@@ -9,11 +9,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 130.76,
+      "value": 133.3,
       "period": "close",
-      "source": "tipranks.com/stocks/ch:novn/historical-prices",
-      "asOf": "2026-12-03",
-      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-04",
+      "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
       "value": 135.22,
@@ -158,8 +158,8 @@
     "beta5y": {
       "value": 0.453,
       "period": "5y",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06",
       "note": "Conflict: valueray shows TTM beta -0.218 (short window). twelvedata page appears partly stale."
     },
     "sectorMetrics": {
@@ -221,16 +221,16 @@
       "source": "unavailable"
     },
     "consensus": {
-      "rating": "hold (8 buy, 11 hold, 4 sell)",
+      "rating": "hold",
       "analysts": 22,
       "buy": 8,
       "hold": 11,
       "sell": 4,
-      "targetAvg": 129.24,
-      "targetHigh": 154.44301,
-      "targetLow": 102.431915,
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16"
+      "targetAvg": 128.5,
+      "targetHigh": 154.27,
+      "targetLow": 102.32,
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06"
     },
     "forwardEstimates": {
       "epsNextFY": null,

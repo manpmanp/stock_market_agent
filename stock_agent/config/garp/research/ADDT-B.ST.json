@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 340.6,
+      "value": 339.2,
       "period": "close",
-      "source": "tipranks.com/stocks/se:addt.b/historical-prices",
-      "asOf": "2026-12-03",
-      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-04",
+      "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
       "value": 365.4,
@@ -155,10 +155,10 @@
       "note": ""
     },
     "beta5y": {
-      "value": 1.116,
+      "value": 1.073,
       "period": "5y",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06",
       "note": "stockanalysis 1.08"
     },
     "sectorMetrics": {},
@@ -227,7 +227,7 @@
       "source": "no source retrieved"
     },
     "consensus": {
-      "rating": "strong_buy (6 buy, 1 hold, 0 sell)",
+      "rating": "strong_buy",
       "analysts": 7,
       "buy": 6,
       "hold": 1,
@@ -235,8 +235,8 @@
       "targetAvg": 382.29,
       "targetHigh": 421,
       "targetLow": 340,
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16"
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06"
     },
     "forwardEstimates": {
       "epsNextFY": null,

@@ -9,11 +9,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 100.44,
+      "value": 99.63,
       "period": "close",
-      "source": "tipranks.com/stocks/fr:san/historical-prices",
-      "asOf": "2026-12-03",
-      "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-04",
+      "note": "Latest close in feed run of 2026-12-06 (weekend)."
     },
     "high52w": {
       "value": 100.44,
@@ -158,8 +158,8 @@
     "beta5y": {
       "value": 0.256,
       "period": "5y",
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06",
       "note": ""
     },
     "sectorMetrics": {
@@ -212,16 +212,16 @@
       "source": "unavailable"
     },
     "consensus": {
-      "rating": "buy (12 buy, 12 hold, 0 sell)",
-      "analysts": 23,
-      "buy": 12,
-      "hold": 12,
+      "rating": "buy",
+      "analysts": 21,
+      "buy": 14,
+      "hold": 8,
       "sell": 0,
-      "targetAvg": 96.36,
-      "targetHigh": 110,
-      "targetLow": 79,
-      "source": "stock-agent /decisions 2026-11-16 14:11:16",
-      "asOf": "2026-11-16",
+      "targetAvg": 103.34,
+      "targetHigh": 125,
+      "targetLow": 85,
+      "source": "stock-agent /decisions 2026-12-06 07:11:20",
+      "asOf": "2026-12-06",
       "note": "3 strong buy + 9 buy, 12 hold, 0 sell (sums to 24 vs 23 stated)."
     },
     "forwardEstimates": {
