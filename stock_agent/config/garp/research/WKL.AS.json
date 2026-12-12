@@ -12,7 +12,7 @@
       "period": "close",
       "source": "tradingeconomics.com/wkl:na",
       "asOf": "2026-12-04",
-      "note": "Single source.Feed stock-agent /decisions unreachable this run (egress refused)."
+      "note": "Single source. No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
       "value": 93.38,

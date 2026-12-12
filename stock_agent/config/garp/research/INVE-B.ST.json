@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T09:00:00+01:00",
   "facts": {
     "price": {
-      "value": 418.05,
+      "value": 409.1,
       "period": "close",
-      "source": "stock-agent /decisions 2026-12-06 07:11:20",
-      "asOf": "2026-12-04",
-      "note": "Latest close in feed run of 2026-12-06 (weekend)."
+      "source": "tipranks.com/stocks/se:inve.b/historical-prices",
+      "asOf": "2026-12-10",
+      "note": "Previous 418.05 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
       "value": 439.6,

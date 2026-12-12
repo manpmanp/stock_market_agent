@@ -9,11 +9,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 88.34,
+      "value": 87.31,
       "period": "close",
-      "source": "stock-agent /decisions 2026-12-06 07:11:20",
-      "asOf": "2026-12-04",
-      "note": "Latest close in feed run of 2026-12-06 (weekend)."
+      "source": "marketscreener.com/quote/stock/NESTLE-S-A-9365334 (header; table to 12-10 at 86.37)",
+      "asOf": "2026-12-11",
+      "note": "Previous 88.34 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
       "value": 89,

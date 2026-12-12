@@ -12,7 +12,7 @@
       "period": "close",
       "source": "uk.marketscreener.com/quote/stock/ELEKTA-AB-6491415 (quotes table)",
       "asOf": "2026-11-18",
-      "note": "Latest final close found; newer quotes not retrievable this run.Feed stock-agent /decisions unreachable this run (egress refused)."
+      "note": "Latest final close found; newer quotes not retrievable this run. No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
       "value": 66.7,

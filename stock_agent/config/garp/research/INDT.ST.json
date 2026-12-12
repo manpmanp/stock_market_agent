@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 275,
+      "value": 266.2,
       "period": "close",
-      "source": "stock-agent /decisions 2026-12-06 07:11:20",
-      "asOf": "2026-12-04",
-      "note": "Latest close in feed run of 2026-12-06 (weekend)."
+      "source": "google.com/finance/quote/INDT:STO",
+      "asOf": "2026-12-11",
+      "note": "Previous 275 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
       "value": 277.8,

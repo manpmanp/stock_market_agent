@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-06T15:29:10Z",
+ "runAt": "2026-12-12T08:57:38Z",
  "title": "Defensive GARP research: top 5 Nordic and top 10 global",
  "files": [
   {
@@ -12,11 +12,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 339.2,
+     "value": 332.4,
      "period": "close",
-     "source": "stock-agent /decisions 2026-12-06 07:11:20",
-     "asOf": "2026-12-04",
-     "note": "Latest close in feed run of 2026-12-06 (weekend)."
+     "source": "tipranks.com/stocks/se:addt.b/historical-prices",
+     "asOf": "2026-12-11",
+     "note": "Previous 339.2 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 365.4,
@@ -331,11 +331,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 410.5,
+     "value": 401.6,
      "period": "close",
-     "source": "stock-agent /decisions 2026-12-06 07:11:20",
-     "asOf": "2026-12-04",
-     "note": "Latest close in feed run of 2026-12-06 (weekend)."
+     "source": "tipranks.com/stocks/se:assa.b/historical-prices",
+     "asOf": "2026-12-10",
+     "note": "Previous 410.5 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 410.5,
@@ -654,7 +654,7 @@
      "period": "close",
      "source": "stock-agent /decisions 2026-12-06 07:11:20",
      "asOf": "2026-12-04",
-     "note": "Latest close in feed run of 2026-12-06 (weekend)."
+     "note": "Latest close in feed run of 2026-12-06 (weekend). No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 214.1,
@@ -968,11 +968,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 275.4,
+     "value": 278.7,
      "period": "close",
      "source": "tipranks.com/stocks/se:axfo/historical-prices",
-     "asOf": "2026-12-03",
-     "note": "Feed stock-agent /decisions unreachable this run (egress refused)."
+     "asOf": "2026-12-10",
+     "note": "Previous 275.4 (2026-12-03). Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": null,
@@ -1310,7 +1310,7 @@
      "period": "close",
      "source": "uk.marketscreener.com/quote/stock/ELEKTA-AB-6491415 (quotes table)",
      "asOf": "2026-11-18",
-     "note": "Latest final close found; newer quotes not retrievable this run.Feed stock-agent /decisions unreachable this run (egress refused)."
+     "note": "Latest final close found; newer quotes not retrievable this run. No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 66.7,
@@ -1713,11 +1713,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 275,
+     "value": 266.2,
      "period": "close",
-     "source": "stock-agent /decisions 2026-12-06 07:11:20",
-     "asOf": "2026-12-04",
-     "note": "Latest close in feed run of 2026-12-06 (weekend)."
+     "source": "google.com/finance/quote/INDT:STO",
+     "asOf": "2026-12-11",
+     "note": "Previous 275 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 277.8,
@@ -2078,11 +2078,11 @@
    "retrievedAt": "2026-11-13T09:00:00+01:00",
    "facts": {
     "price": {
-     "value": 418.05,
+     "value": 409.1,
      "period": "close",
-     "source": "stock-agent /decisions 2026-12-06 07:11:20",
-     "asOf": "2026-12-04",
-     "note": "Latest close in feed run of 2026-12-06 (weekend)."
+     "source": "tipranks.com/stocks/se:inve.b/historical-prices",
+     "asOf": "2026-12-10",
+     "note": "Previous 418.05 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 439.6,
@@ -2438,7 +2438,7 @@
      "period": "close",
      "source": "stock-agent /decisions 2026-12-06 07:11:20",
      "asOf": "2026-12-04",
-     "note": "Latest close in feed run of 2026-12-06 (weekend)."
+     "note": "Latest close in feed run of 2026-12-06 (weekend). No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 388.2,
@@ -2758,7 +2758,7 @@
      "period": "close",
      "source": "stock-agent /decisions 2026-12-06 07:11:20",
      "asOf": "2026-12-04",
-     "note": "Latest close in feed run of 2026-12-06 (weekend)."
+     "note": "Latest close in feed run of 2026-12-06 (weekend). No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 205,
@@ -3139,11 +3139,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 88.34,
+     "value": 87.31,
      "period": "close",
-     "source": "stock-agent /decisions 2026-12-06 07:11:20",
-     "asOf": "2026-12-04",
-     "note": "Latest close in feed run of 2026-12-06 (weekend)."
+     "source": "marketscreener.com/quote/stock/NESTLE-S-A-9365334 (header; table to 12-10 at 86.37)",
+     "asOf": "2026-12-11",
+     "note": "Previous 88.34 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 89,
@@ -3477,11 +3477,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 133.3,
+     "value": 133.64,
      "period": "close",
-     "source": "stock-agent /decisions 2026-12-06 07:11:20",
-     "asOf": "2026-12-04",
-     "note": "Latest close in feed run of 2026-12-06 (weekend)."
+     "source": "tipranks.com/stocks/ch:novn/historical-prices",
+     "asOf": "2026-12-09",
+     "note": "Previous 133.3 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 135.22,
@@ -3791,7 +3791,7 @@
      "period": "close",
      "source": "stock-agent /decisions 2026-12-06 07:11:20",
      "asOf": "2026-12-04",
-     "note": "Latest close in feed run of 2026-12-06 (weekend)."
+     "note": "Latest close in feed run of 2026-12-06 (weekend). No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 409.95,
@@ -4158,7 +4158,7 @@
      "period": "close",
      "source": "stock-agent /decisions 2026-12-06 07:11:20",
      "asOf": "2026-12-04",
-     "note": "Latest close in feed run of 2026-12-06 (weekend)."
+     "note": "Latest close in feed run of 2026-12-06 (weekend). No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 131.2,
@@ -4517,7 +4517,7 @@
      "period": "close",
      "source": "stock-agent /decisions 2026-12-06 07:11:20",
      "asOf": "2026-12-04",
-     "note": "Latest close in feed run of 2026-12-06 (weekend)."
+     "note": "Latest close in feed run of 2026-12-06 (weekend). No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 3448.5,
@@ -4804,7 +4804,7 @@
      "period": "close",
      "source": "stockanalysis.com/quote/swx/RO/history",
      "asOf": "2026-11-27",
-     "note": "CHF. stockanalysis SWX:RO line (same line as the previous halo-technologies RO quote); previous 415.8 (2026-11-12). Class label not shown on page."
+     "note": "CHF. stockanalysis SWX:RO line (same line as the previous halo-technologies RO quote); previous 415.8 (2026-11-12). Class label not shown on page. No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 415.8,
@@ -5102,11 +5102,11 @@
    "retrievedAt": "2026-11-13T12:00:00+01:00",
    "facts": {
     "price": {
-     "value": 99.63,
+     "value": 98.33,
      "period": "close",
-     "source": "stock-agent /decisions 2026-12-06 07:11:20",
-     "asOf": "2026-12-04",
-     "note": "Latest close in feed run of 2026-12-06 (weekend)."
+     "source": "tradingeconomics.com/san:fp",
+     "asOf": "2026-12-11",
+     "note": "Previous 99.63 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 100.44,
@@ -5406,7 +5406,7 @@
      "period": "close",
      "source": "stock-agent /decisions 2026-12-06 07:11:20",
      "asOf": "2026-12-04",
-     "note": "Latest close in feed run of 2026-12-06 (weekend)."
+     "note": "Latest close in feed run of 2026-12-06 (weekend). No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 219.65,
@@ -5685,7 +5685,7 @@
      "period": "close",
      "source": "stockanalysis.com/quote/sto/SWEC.B; tipranks se:swec.b",
      "asOf": "2026-11-16",
-     "note": "Latest close found; newer quotes not retrievable this run.Feed stock-agent /decisions unreachable this run (egress refused)."
+     "note": "Latest close found; newer quotes not retrievable this run. No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 179.8,
@@ -6040,7 +6040,7 @@
      "period": "close",
      "source": "tradingeconomics.com/wkl:na",
      "asOf": "2026-12-04",
-     "note": "Single source.Feed stock-agent /decisions unreachable this run (egress refused)."
+     "note": "Single source. No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 93.38,
@@ -6326,11 +6326,11 @@
    "businessSummary": "North America's largest collector and landfill operator of solid waste, plus recycling, renewable gas and (since the Nov 2024 Stericycle acquisition) medical and secure-information waste services.",
    "facts": {
     "price": {
-     "value": 244.42,
+     "value": 242.45,
      "period": "close",
-     "source": "stock-agent /decisions 2026-12-06 07:11:20",
-     "asOf": "2026-12-04",
-     "note": "Latest close in feed run of 2026-12-06 (weekend)."
+     "source": "tipranks.com/stocks/wm/historical-prices; tradingeconomics.com/wm:us",
+     "asOf": "2026-12-10",
+     "note": "Previous 244.42 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
     },
     "high52w": {
      "value": 248.13,
