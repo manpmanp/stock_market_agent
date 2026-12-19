@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 294.2,
+      "value": 298.2,
       "period": "close",
-      "source": "stock-agent /decisions 2026-12-06 07:11:20",
-      "asOf": "2026-12-04",
-      "note": "Latest close in feed run of 2026-12-06 (weekend). No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
+      "source": "tipranks.com/stocks/se:lifco.b/historical-prices",
+      "asOf": "2026-12-17",
+      "note": "Previous 294.2 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-19, egress refused); beta and consensus unchanged."
     },
     "high52w": {
       "value": 388.2,

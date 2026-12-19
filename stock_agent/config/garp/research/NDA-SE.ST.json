@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T09:00:00+01:00",
   "facts": {
     "price": {
-      "value": 180,
+      "value": 179.1,
       "period": "close",
-      "source": "stock-agent /decisions 2026-12-06 07:11:20",
-      "asOf": "2026-12-04",
-      "note": "Latest close in feed run of 2026-12-06 (weekend). No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
+      "source": "tipranks.com/stocks/se:nda.se/forecast",
+      "asOf": "2026-12-14",
+      "note": "Previous 180 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-19, egress refused); beta and consensus unchanged."
     },
     "high52w": {
       "value": 205,

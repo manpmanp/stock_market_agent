@@ -8,11 +8,11 @@
   "businessSummary": "Enterprise resource planning and business applications (S/4HANA Cloud, Business Technology Platform, SuccessFactors, Ariba, Concur). Cloud now the large majority of revenue; 113,076 FTE at 2026-09-30.",
   "facts": {
     "price": {
-      "value": 191.06,
+      "value": 179.08,
       "period": "close",
-      "source": "stock-agent /decisions 2026-12-06 07:11:20",
-      "asOf": "2026-12-04",
-      "note": "Latest close in feed run of 2026-12-06 (weekend). No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
+      "source": "tipranks.com/stocks/de:sap/historical-prices",
+      "asOf": "2026-12-16",
+      "note": "Previous 191.06 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-19, egress refused); beta and consensus unchanged."
     },
     "high52w": {
       "value": 219.65,

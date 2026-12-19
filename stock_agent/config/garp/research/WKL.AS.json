@@ -8,18 +8,18 @@
   "businessSummary": "Dutch professional-information and expert-solutions group: UpToDate and clinical decision support, CCH tax software, legal and regulatory content/software, compliance (CT Corporation), and CCH Tagetik/ESG. 85% recurring revenue; North America 63% of revenue.",
   "facts": {
     "price": {
-      "value": 91.94,
+      "value": 95.08,
       "period": "close",
-      "source": "tradingeconomics.com/wkl:na",
-      "asOf": "2026-12-04",
-      "note": "Single source. No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
+      "source": "eoddata.com/stockquote/AMS/WKL.htm (single source; currency not stated on page, consistent with EUR)",
+      "asOf": "2026-12-18",
+      "note": "Previous 91.94 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-19, egress refused); beta and consensus unchanged."
     },
     "high52w": {
-      "value": 93.38,
-      "period": "52 weeks to 2026-11-12",
-      "source": "https://www.debelegger.nl/en/stock/WKL.AS",
-      "asOf": "2026-11-12",
-      "note": "EUR; single source. SANITY FLAG: stockanalysis shows 52-week price change of -21.79% on 2026-10-23 at 88.18, implying ~112.7 a year earlier, which would exceed 93.38 unless the share price fell sharply between 2025-10-23 and 2025-11-12; not reconciled. Conflicts with 95.84 (halo); unresolved in fact check."
+      "value": 96.78,
+      "period": "52w",
+      "source": "eoddata.com/stockquote/AMS/WKL.htm",
+      "asOf": "2026-12-18",
+      "note": "Year high per eoddata; previous recorded 93.38 (debelegger, to 2026-11-12). Year low on that page 54.64 not adopted (conflicts with other sources)."
     },
     "low52w": {
       "value": 53.7,

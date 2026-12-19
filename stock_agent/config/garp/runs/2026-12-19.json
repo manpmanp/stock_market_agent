@@ -1,0 +1,1565 @@
+{
+  "runAt": "2026-12-19T08:59:40Z",
+  "rows": [
+    {
+      "ticker": "SAP.DE",
+      "name": "SAP SE",
+      "currency": "EUR",
+      "price": 179.08,
+      "weightedFairValue": 231.95999999999998,
+      "marginOfSafety": 0.22797033971374359,
+      "upside": 0.2952870225597497,
+      "bearDownside": -0.03506812597721687,
+      "requiredMarginOfSafety": 0.2,
+      "entryPrice": 185.56799999999998,
+      "accumulateLow": 162.372,
+      "accumulateHigh": 185.56799999999998,
+      "entryStatus": "BUY ZONE",
+      "return5y": {
+        "capital": 0.14565529761248547,
+        "dividend": 0.011,
+        "total": 0.15665529761248548,
+        "byScenario": {
+          "bear": 0.06693779522102071,
+          "base": 0.1669942661238487,
+          "bull": 0.22569486298122376
+        }
+      },
+      "return10y": {
+        "capital": 0.09646438516521921,
+        "dividend": 0.011,
+        "total": 0.10746438516521921
+      },
+      "pctOf52wHigh": 0.8152970635101298,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "green",
+          "detail": "EV/EBIT 21.4 → 20.5"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "na",
+          "detail": "fewer than 3 years"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "na",
+          "detail": "fewer than 3 years"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "green",
+          "detail": "0.03x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "na",
+          "detail": "insufficient history"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "green",
+          "detail": "18.5% vs 8.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "4 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 1,
+      "composite": 82.58486684896411,
+      "region": "global",
+      "rank": 1,
+      "regionRank": 1
+    },
+    {
+      "ticker": "WKL.AS",
+      "name": "Wolters Kluwer N.V.",
+      "currency": "EUR",
+      "price": 95.08,
+      "weightedFairValue": 123.739,
+      "marginOfSafety": 0.23160846620709719,
+      "upside": 0.3014198569625579,
+      "bearDownside": -0.05658392932267564,
+      "requiredMarginOfSafety": 0.2,
+      "entryPrice": 98.9912,
+      "accumulateLow": 86.61730000000001,
+      "accumulateHigh": 98.9912,
+      "entryStatus": "BUY ZONE",
+      "return5y": {
+        "capital": 0.10589945427835197,
+        "dividend": 0.028,
+        "total": 0.13389945427835198,
+        "byScenario": {
+          "bear": 0.06117305224836664,
+          "base": 0.1498776314908938,
+          "bull": 0.20304361429197534
+        }
+      },
+      "return10y": {
+        "capital": 0.07830694775549114,
+        "dividend": 0.028,
+        "total": 0.10630694775549114
+      },
+      "pctOf52wHigh": 0.9824343872700971,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "green",
+          "detail": "P/E 16.5 → 14.9"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "na",
+          "detail": "fewer than 3 years"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "na",
+          "detail": "fewer than 3 years"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "amber",
+          "detail": "2.00x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "green",
+          "detail": "FCF/EBIT 79.8% over 2 yrs"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "green",
+          "detail": "18.0% vs 8.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "4 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 1,
+      "composite": 77.32875874803798,
+      "region": "global",
+      "rank": 2,
+      "regionRank": 2
+    },
+    {
+      "ticker": "REL.L",
+      "name": "RELX PLC",
+      "currency": "GBp",
+      "price": 3241,
+      "weightedFairValue": 3740.212,
+      "marginOfSafety": 0.13347157861639924,
+      "upside": 0.15403023758099343,
+      "bearDownside": -0.09935205183585316,
+      "requiredMarginOfSafety": 0.2,
+      "entryPrice": 2992.1696,
+      "accumulateLow": 2618.1484,
+      "accumulateHigh": 2992.1696,
+      "entryStatus": "NEAR ENTRY",
+      "return5y": {
+        "capital": 0.08224760390418658,
+        "dividend": 0.022,
+        "total": 0.10424760390418658,
+        "byScenario": {
+          "bear": 0.040268835082176026,
+          "base": 0.11831637293532846,
+          "bull": 0.16504383455934765
+        }
+      },
+      "return10y": {
+        "capital": 0.06445973611950534,
+        "dividend": 0.022,
+        "total": 0.08645973611950533
+      },
+      "pctOf52wHigh": 0.9398289111207772,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "green",
+          "detail": "P/E 24.2 → 20.3"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "na",
+          "detail": "fewer than 3 years"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "na",
+          "detail": "fewer than 3 years"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "amber",
+          "detail": "2.00x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "na",
+          "detail": "insufficient history"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "green",
+          "detail": "23.6% vs 8.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "amber",
+          "detail": "3 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 0,
+      "composite": 76.55966263660149,
+      "region": "global",
+      "rank": 3,
+      "regionRank": 3
+    },
+    {
+      "ticker": "SAN.PA",
+      "name": "Sanofi",
+      "currency": "EUR",
+      "price": 98.24,
+      "weightedFairValue": 109.00800000000001,
+      "marginOfSafety": 0.09878174078966695,
+      "upside": 0.10960912052117289,
+      "bearDownside": -0.1754885993485341,
+      "requiredMarginOfSafety": 0.3,
+      "entryPrice": 76.3056,
+      "accumulateLow": 65.40480000000001,
+      "accumulateHigh": 76.3056,
+      "entryStatus": "BELOW FAIR VALUE",
+      "return5y": {
+        "capital": 0.04521449427523135,
+        "dividend": 0.048,
+        "total": 0.09321449427523135,
+        "byScenario": {
+          "bear": 0.010142354180604121,
+          "base": 0.10963501345674938,
+          "bull": 0.17677140646337713
+        }
+      },
+      "return10y": {
+        "capital": 0.035707897162660415,
+        "dividend": 0.048,
+        "total": 0.08370789716266042
+      },
+      "pctOf52wHigh": 0.9780963759458383,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "green",
+          "detail": "P/E 25.0 → 9.3"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "na",
+          "detail": "fewer than 3 years"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "na",
+          "detail": "fewer than 3 years"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "green",
+          "detail": "0.94x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "na",
+          "detail": "insufficient history"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "na",
+          "detail": "unavailable"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "amber",
+          "detail": "3 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 0,
+      "composite": 65.71521345008505,
+      "region": "global",
+      "rank": 4,
+      "regionRank": 4
+    },
+    {
+      "ticker": "INVE-B.ST",
+      "name": "Investor AB (B)",
+      "currency": "SEK",
+      "price": 411.35,
+      "weightedFairValue": 419.0175,
+      "marginOfSafety": 0.01829875840507844,
+      "upside": 0.018639844414731987,
+      "bearDownside": -0.1507232283943114,
+      "requiredMarginOfSafety": 0.2,
+      "entryPrice": 335.214,
+      "accumulateLow": 293.31225,
+      "accumulateHigh": 335.214,
+      "entryStatus": "BELOW FAIR VALUE",
+      "return5y": {
+        "capital": 0.059095412899688726,
+        "dividend": 0.013,
+        "total": 0.07209541289968872,
+        "byScenario": {
+          "bear": -0.008018317411737764,
+          "base": 0.0817953129317731,
+          "bull": 0.13280934314694648
+        }
+      },
+      "return10y": {
+        "capital": 0.06942122575821563,
+        "dividend": 0.013,
+        "total": 0.08242122575821563
+      },
+      "pctOf52wHigh": 0.93573703366697,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "na",
+          "detail": "unavailable"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "na",
+          "detail": "fewer than 3 years"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "na",
+          "detail": "n/a for sector"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "na",
+          "detail": "n/a for sector"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "na",
+          "detail": "n/a for sector"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "na",
+          "detail": "n/a for holding co."
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "4 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 1,
+      "composite": 65.05379153011397,
+      "region": "nordic",
+      "rank": 5,
+      "regionRank": 1
+    },
+    {
+      "ticker": "ROG.SW",
+      "name": "Roche Holding AG (Genussschein)",
+      "currency": "CHF",
+      "price": 412.8,
+      "weightedFairValue": 391.29999999999995,
+      "marginOfSafety": -0.054945054945055194,
+      "upside": -0.05208333333333348,
+      "bearDownside": -0.25872093023255816,
+      "requiredMarginOfSafety": 0.2,
+      "entryPrice": 313.03999999999996,
+      "accumulateLow": 273.90999999999997,
+      "accumulateHigh": 313.03999999999996,
+      "entryStatus": "ABOVE FAIR VALUE",
+      "return5y": {
+        "capital": 0.014624552428077864,
+        "dividend": 0.024,
+        "total": 0.038624552428077864,
+        "byScenario": {
+          "bear": -0.01907811966594488,
+          "base": 0.04365607474236997,
+          "bull": 0.0862641798935164
+        }
+      },
+      "return10y": {
+        "capital": 0.025797200368534418,
+        "dividend": 0.024,
+        "total": 0.04979720036853442
+      },
+      "pctOf52wHigh": 0.9927849927849928,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "amber",
+          "detail": "P/E 20.7 → 21.8"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "na",
+          "detail": "fewer than 3 years"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "na",
+          "detail": "fewer than 3 years"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "na",
+          "detail": "unavailable"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "na",
+          "detail": "insufficient history"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "green",
+          "detail": "17.9% vs 8.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "amber",
+          "detail": "3 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 0,
+      "composite": 64.6140251015205,
+      "region": "global",
+      "rank": 6,
+      "regionRank": 5
+    },
+    {
+      "ticker": "ORK.OL",
+      "name": "Orkla ASA",
+      "currency": "NOK",
+      "price": 110.7,
+      "weightedFairValue": 119.91499999999999,
+      "marginOfSafety": 0.0768460993203518,
+      "upside": 0.08324299909665744,
+      "bearDownside": -0.1375790424570913,
+      "requiredMarginOfSafety": 0.3,
+      "entryPrice": 83.94049999999999,
+      "accumulateLow": 71.949,
+      "accumulateHigh": 83.94049999999999,
+      "entryStatus": "BELOW FAIR VALUE",
+      "return5y": {
+        "capital": 0.049453850066547955,
+        "dividend": 0.057,
+        "total": 0.10645385006654795,
+        "byScenario": {
+          "bear": 0.04333811834384777,
+          "base": 0.1117780710508261,
+          "bull": 0.15892113982069184
+        }
+      },
+      "return10y": {
+        "capital": 0.03743033313730079,
+        "dividend": 0.057,
+        "total": 0.09443033313730079
+      },
+      "pctOf52wHigh": 0.8437500000000001,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "green",
+          "detail": "P/E 15.8 → 14.3"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "green",
+          "detail": "CAGR 9.1%, 0 down yr(s)"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "amber",
+          "detail": "9.9% vs avg 11.0%"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "green",
+          "detail": "1.40x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "green",
+          "detail": "FCF/EBIT 71.8% over 5 yrs"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "amber",
+          "detail": "9.2% vs 8.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "6 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 1,
+      "composite": 60.1624164158077,
+      "region": "nordic",
+      "rank": 7,
+      "regionRank": 2
+    },
+    {
+      "ticker": "WM",
+      "name": "Waste Management, Inc.",
+      "currency": "USD",
+      "price": 235.2,
+      "weightedFairValue": 231.7025,
+      "marginOfSafety": -0.015094787496898077,
+      "upside": -0.014870323129251739,
+      "bearDownside": -0.20446428571428565,
+      "requiredMarginOfSafety": 0.2,
+      "entryPrice": 185.362,
+      "accumulateLow": 162.19175,
+      "accumulateHigh": 185.362,
+      "entryStatus": "ABOVE FAIR VALUE",
+      "return5y": {
+        "capital": 0.043427613199376824,
+        "dividend": 0.016,
+        "total": 0.059427613199376825,
+        "byScenario": {
+          "bear": 0.00930672439825829,
+          "base": 0.06414483243702306,
+          "bull": 0.1001140635252029
+        }
+      },
+      "return10y": {
+        "capital": 0.04646124457045331,
+        "dividend": 0.016,
+        "total": 0.06246124457045331
+      },
+      "pctOf52wHigh": 0.9478902188369,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "green",
+          "detail": "P/E 31.0 → 27.5"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "na",
+          "detail": "fewer than 3 years"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "na",
+          "detail": "fewer than 3 years"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "amber",
+          "detail": "2.82x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "amber",
+          "detail": "FCF/EBIT 58.3% over 2 yrs"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "na",
+          "detail": "unavailable"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "4 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 1,
+      "composite": 59.08291024859774,
+      "region": "global",
+      "rank": 8,
+      "regionRank": 6
+    },
+    {
+      "ticker": "SWEC-B.ST",
+      "name": "Sweco AB (B)",
+      "currency": "SEK",
+      "price": 147.4,
+      "weightedFairValue": 152.85,
+      "marginOfSafety": 0.03565587176970875,
+      "upside": 0.036974219810040676,
+      "bearDownside": -0.18032564450474908,
+      "requiredMarginOfSafety": 0.3,
+      "entryPrice": 106.99499999999999,
+      "accumulateLow": 91.71,
+      "accumulateHigh": 106.99499999999999,
+      "entryStatus": "BELOW FAIR VALUE",
+      "return5y": {
+        "capital": 0.04810440137520691,
+        "dividend": 0.027,
+        "total": 0.07510440137520691,
+        "byScenario": {
+          "bear": 0.011005057135625693,
+          "base": 0.08299071175011505,
+          "bull": 0.12343112486497185
+        }
+      },
+      "return10y": {
+        "capital": 0.0459983644580349,
+        "dividend": 0.027,
+        "total": 0.0729983644580349
+      },
+      "pctOf52wHigh": 0.8197997775305895,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "green",
+          "detail": "P/E 21.0 → 19.1"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "green",
+          "detail": "CAGR 8.7%, 0 down yr(s)"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "green",
+          "detail": "10.2% vs avg 10.0%"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "green",
+          "detail": "0.80x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "green",
+          "detail": "FCF/EBIT 111.1% over 3 yrs"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "green",
+          "detail": "17.2% vs 8.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "5 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 1,
+      "composite": 57.10060790236951,
+      "region": "nordic",
+      "rank": 9,
+      "regionRank": 3
+    },
+    {
+      "ticker": "ATCO-A.ST",
+      "name": "Atlas Copco AB (A shares)",
+      "currency": "SEK",
+      "price": 188.65,
+      "weightedFairValue": 166.1225,
+      "marginOfSafety": -0.1356077593342262,
+      "upside": -0.11941425921017756,
+      "bearDownside": -0.3273257354890008,
+      "requiredMarginOfSafety": 0.2,
+      "entryPrice": 132.898,
+      "accumulateLow": 116.28575000000001,
+      "accumulateHigh": 132.898,
+      "entryStatus": "ABOVE FAIR VALUE",
+      "return5y": {
+        "capital": 0.02034257224555433,
+        "dividend": 0.016,
+        "total": 0.03634257224555433,
+        "byScenario": {
+          "bear": -0.038137507083565794,
+          "base": 0.04147403515713875,
+          "bull": 0.10055972575150561
+        }
+      },
+      "return10y": {
+        "capital": 0.028117866923392548,
+        "dividend": 0.016,
+        "total": 0.04411786692339255
+      },
+      "pctOf52wHigh": 0.8811303129378796,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "na",
+          "detail": "unavailable"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "green",
+          "detail": "CAGR 8.9%, 1 down yr(s)"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "green",
+          "detail": "21.0% vs avg 21.5%"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "green",
+          "detail": "0.30x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "green",
+          "detail": "FCF/EBIT 75.0% over 6 yrs"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "green",
+          "detail": "24.0% vs 8.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "4 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 1,
+      "composite": 57.081178386434686,
+      "region": "nordic",
+      "rank": 10,
+      "regionRank": 4
+    },
+    {
+      "ticker": "ASSA-B.ST",
+      "name": "Assa Abloy AB",
+      "currency": "SEK",
+      "price": 401.6,
+      "weightedFairValue": 379.54999999999995,
+      "marginOfSafety": -0.05809511263338174,
+      "upside": -0.05490537848605592,
+      "bearDownside": -0.23242031872509972,
+      "requiredMarginOfSafety": 0.2,
+      "entryPrice": 303.64,
+      "accumulateLow": 265.685,
+      "accumulateHigh": 303.64,
+      "entryStatus": "ABOVE FAIR VALUE",
+      "return5y": {
+        "capital": 0.03139828014185567,
+        "dividend": 0.017,
+        "total": 0.04839828014185567,
+        "byScenario": {
+          "bear": -0.014824654526669936,
+          "base": 0.053894313385338774,
+          "bull": 0.10062914832341506
+        }
+      },
+      "return10y": {
+        "capital": 0.038170553798664464,
+        "dividend": 0.017,
+        "total": 0.055170553798664465
+      },
+      "pctOf52wHigh": 0.9783191230207066,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "na",
+          "detail": "unavailable"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "green",
+          "detail": "CAGR 9.8%, 1 down yr(s)"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "green",
+          "detail": "16.6% vs avg 15.6%"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "amber",
+          "detail": "2.10x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "green",
+          "detail": "FCF/EBIT 79.8% over 6 yrs"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "amber",
+          "detail": "10.7% vs 8.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "4 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 1,
+      "composite": 56.75139622466038,
+      "region": "nordic",
+      "rank": 11,
+      "regionRank": 5
+    },
+    {
+      "ticker": "LIFCO-B.ST",
+      "name": "Lifco AB (B shares)",
+      "currency": "SEK",
+      "price": 298.2,
+      "weightedFairValue": 275.995,
+      "marginOfSafety": -0.08045435605717488,
+      "upside": -0.07446344735077126,
+      "bearDownside": -0.2870892018779342,
+      "requiredMarginOfSafety": 0.2,
+      "entryPrice": 220.79600000000002,
+      "accumulateLow": 193.19650000000001,
+      "accumulateHigh": 220.79600000000002,
+      "entryStatus": "ABOVE FAIR VALUE",
+      "return5y": {
+        "capital": 0.025581290188687628,
+        "dividend": 0.009,
+        "total": 0.03458129018868763,
+        "byScenario": {
+          "bear": -0.05058418665059695,
+          "base": 0.04379310000474789,
+          "bull": 0.10132314739585167
+        }
+      },
+      "return10y": {
+        "capital": 0.03301678742548941,
+        "dividend": 0.009,
+        "total": 0.042016787425489414
+      },
+      "pctOf52wHigh": 0.768160741885626,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "green",
+          "detail": "P/E 33.3 → 30.4"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "green",
+          "detail": "CAGR 10.9%, 0 down yr(s)"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "green",
+          "detail": "18.8% vs avg 18.5%"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "green",
+          "detail": "1.60x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "green",
+          "detail": "FCF/EBIT 84.0% over 6 yrs"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "green",
+          "detail": "20.5% vs 8.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "5 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 1,
+      "composite": 54.730861702949476,
+      "region": "nordic",
+      "rank": 12,
+      "regionRank": 6
+    },
+    {
+      "ticker": "ADDT-B.ST",
+      "name": "Addtech AB (B shares)",
+      "currency": "SEK",
+      "price": 332.4,
+      "weightedFairValue": 291.51,
+      "marginOfSafety": -0.14026963054440666,
+      "upside": -0.12301444043321297,
+      "bearDownside": -0.3241877256317689,
+      "requiredMarginOfSafety": 0.2,
+      "entryPrice": 233.208,
+      "accumulateLow": 204.05700000000002,
+      "accumulateHigh": 233.208,
+      "entryStatus": "ABOVE FAIR VALUE",
+      "return5y": {
+        "capital": 0.02213117188221092,
+        "dividend": 0.011,
+        "total": 0.033131171882210916,
+        "byScenario": {
+          "bear": -0.05136421407353943,
+          "base": 0.04227479410588951,
+          "bull": 0.09933931339060408
+        }
+      },
+      "return10y": {
+        "capital": 0.031353754019262714,
+        "dividend": 0.011,
+        "total": 0.04235375401926271
+      },
+      "pctOf52wHigh": 0.909688013136289,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "na",
+          "detail": "unavailable"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "green",
+          "detail": "CAGR 10.4%, 0 down yr(s)"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "green",
+          "detail": "13.7% vs avg 12.1%"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "green",
+          "detail": "1.50x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "green",
+          "detail": "FCF/EBIT 90.5% over 6 yrs"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "green",
+          "detail": "22.0% vs 8.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "4 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 1,
+      "composite": 52.876842029809474,
+      "region": "nordic",
+      "rank": 13,
+      "regionRank": 7
+    },
+    {
+      "ticker": "NOVN.SW",
+      "name": "Novartis AG",
+      "currency": "CHF",
+      "price": 131.54,
+      "weightedFairValue": 135.3825,
+      "marginOfSafety": 0.02838254575000465,
+      "upside": 0.02921164664740772,
+      "bearDownside": -0.18960012163600426,
+      "requiredMarginOfSafety": 0.3,
+      "entryPrice": 94.76774999999999,
+      "accumulateLow": 81.22949999999999,
+      "accumulateHigh": 94.76774999999999,
+      "entryStatus": "BELOW FAIR VALUE",
+      "return5y": {
+        "capital": 0.03085757541721093,
+        "dividend": 0.028,
+        "total": 0.05885757541721093,
+        "byScenario": {
+          "bear": -0.01317384243475819,
+          "base": 0.06399761081268959,
+          "bull": 0.12060892247822272
+        }
+      },
+      "return10y": {
+        "capital": 0.033037426222796124,
+        "dividend": 0.028,
+        "total": 0.06103742622279612
+      },
+      "pctOf52wHigh": 0.9727850909628752,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "green",
+          "detail": "P/E 32.2 → 16.4"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "na",
+          "detail": "fewer than 3 years"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "na",
+          "detail": "fewer than 3 years"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "na",
+          "detail": "unavailable"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "green",
+          "detail": "FCF/EBIT 105.2% over 2 yrs"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "green",
+          "detail": "14.8% vs 8.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "4 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 1,
+      "composite": 51.518115991721224,
+      "region": "global",
+      "rank": 14,
+      "regionRank": 7
+    },
+    {
+      "ticker": "NESN.SW",
+      "name": "Nestle S.A.",
+      "currency": "CHF",
+      "price": 85.09,
+      "weightedFairValue": 83.2525,
+      "marginOfSafety": -0.02207140926698914,
+      "upside": -0.021594781995534218,
+      "bearDownside": -0.22717123046186383,
+      "requiredMarginOfSafety": 0.3,
+      "entryPrice": 58.27674999999999,
+      "accumulateLow": 49.951499999999996,
+      "accumulateHigh": 58.27674999999999,
+      "entryStatus": "ABOVE FAIR VALUE",
+      "return5y": {
+        "capital": 0.012675226295063152,
+        "dividend": 0.035,
+        "total": 0.047675226295063156,
+        "byScenario": {
+          "bear": -0.007640154089467971,
+          "base": 0.05266319804154071,
+          "bull": 0.09301466318663917
+        }
+      },
+      "return10y": {
+        "capital": 0.02306011612637987,
+        "dividend": 0.035,
+        "total": 0.058060116126379874
+      },
+      "pctOf52wHigh": 0.9560674157303372,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "green",
+          "detail": "EV/EBIT 18.5 → 18.5"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "amber",
+          "detail": "CAGR 0.7%, 3 down yr(s)"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "amber",
+          "detail": "15.5% vs avg 16.7%"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "amber",
+          "detail": "3.17x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "na",
+          "detail": "insufficient history"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "green",
+          "detail": "12.3% vs 8.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "4 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 1,
+      "composite": 48.95833950759234,
+      "region": "global",
+      "rank": 15,
+      "regionRank": 8
+    },
+    {
+      "ticker": "INDT.ST",
+      "name": "Indutrade AB",
+      "currency": "SEK",
+      "price": 270,
+      "weightedFairValue": 239.52,
+      "marginOfSafety": -0.12725450901803592,
+      "upside": -0.11288888888888882,
+      "bearDownside": -0.32207407407407407,
+      "requiredMarginOfSafety": 0.3,
+      "entryPrice": 167.664,
+      "accumulateLow": 143.712,
+      "accumulateHigh": 167.664,
+      "entryStatus": "ABOVE FAIR VALUE",
+      "return5y": {
+        "capital": 0.027598905722389017,
+        "dividend": 0.012,
+        "total": 0.03959890572238901,
+        "byScenario": {
+          "bear": -0.03330835899259367,
+          "base": 0.04658555894123427,
+          "bull": 0.09853286399968118
+        }
+      },
+      "return10y": {
+        "capital": 0.036564065429279036,
+        "dividend": 0.012,
+        "total": 0.04856406542927903
+      },
+      "pctOf52wHigh": 0.9719222462203023,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "green",
+          "detail": "P/E 35.1 → 27.3"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "green",
+          "detail": "CAGR 8.8%, 1 down yr(s)"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "green",
+          "detail": "12.1% vs avg 12.7%"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "green",
+          "detail": "1.69x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "green",
+          "detail": "FCF/EBIT 85.4% over 6 yrs"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "green",
+          "detail": "18.0% vs 8.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "4 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 1,
+      "composite": 45.145476028866454,
+      "region": "nordic",
+      "rank": 16,
+      "regionRank": 8
+    },
+    {
+      "ticker": "NDA-SE.ST",
+      "name": "Nordea Bank Abp",
+      "currency": "SEK",
+      "price": 179.1,
+      "weightedFairValue": 175.4,
+      "marginOfSafety": -0.021094640820980448,
+      "upside": -0.02065884980457844,
+      "bearDownside": -0.23372417643774424,
+      "requiredMarginOfSafety": 0.3,
+      "entryPrice": 122.78,
+      "accumulateLow": 105.24,
+      "accumulateHigh": 122.78,
+      "entryStatus": "ABOVE FAIR VALUE",
+      "return5y": {
+        "capital": -0.007465481587433709,
+        "dividend": 0.05,
+        "total": 0.042534518412566294,
+        "byScenario": {
+          "bear": -0.047641097023506204,
+          "base": 0.056911251526062315,
+          "bull": 0.10395666762164675
+        }
+      },
+      "return10y": {
+        "capital": 0.003942537925433032,
+        "dividend": 0.05,
+        "total": 0.053942537925433034
+      },
+      "pctOf52wHigh": 0.8736585365853659,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "na",
+          "detail": "unavailable"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "green",
+          "detail": "CAGR 5.1%, 1 down yr(s)"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "na",
+          "detail": "n/a for sector"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "na",
+          "detail": "n/a for sector"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "na",
+          "detail": "n/a for sector"
+        },
+        {
+          "indicator": "ROE vs cost of equity",
+          "light": "green",
+          "detail": "15.1% vs 10.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "5 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "green",
+          "detail": "stable"
+        }
+      ],
+      "trapReds": 1,
+      "composite": 44.722176389228615,
+      "region": "nordic",
+      "rank": 17,
+      "regionRank": 9
+    },
+    {
+      "ticker": "AXFO.ST",
+      "name": "Axfood AB",
+      "currency": "SEK",
+      "price": 278.5,
+      "weightedFairValue": 255.355,
+      "marginOfSafety": -0.09063852284075113,
+      "upside": -0.08310592459605026,
+      "bearDownside": -0.23622980251346493,
+      "requiredMarginOfSafety": 0.3,
+      "entryPrice": 178.74849999999998,
+      "accumulateLow": 153.213,
+      "accumulateHigh": 178.74849999999998,
+      "entryStatus": "ABOVE FAIR VALUE",
+      "return5y": {
+        "capital": 0.0018370799256668124,
+        "dividend": 0.033,
+        "total": 0.034837079925666814,
+        "byScenario": {
+          "bear": -0.011901842518766498,
+          "base": 0.037411024405183374,
+          "bull": 0.076428113411067
+        }
+      },
+      "return10y": {
+        "capital": 0.006602315030097616,
+        "dividend": 0.033,
+        "total": 0.03960231503009762
+      },
+      "pctOf52wHigh": null,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "green",
+          "detail": "P/E 24.0 → 23.4"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "green",
+          "detail": "CAGR 11.4%, 0 down yr(s)"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "green",
+          "detail": "4.0% vs avg 4.3%"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "amber",
+          "detail": "2.10x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "green",
+          "detail": "FCF/EBIT 127.0% over 5 yrs"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "green",
+          "detail": "15.9% vs 8.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "5 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "red",
+          "detail": "weakening"
+        }
+      ],
+      "trapReds": 2,
+      "composite": 40.71546448283093,
+      "region": "nordic",
+      "rank": 18,
+      "regionRank": 10
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "name": "Novo Nordisk A/S (B)",
+      "currency": "DKK",
+      "price": 274.35,
+      "weightedFairValue": 292.278,
+      "marginOfSafety": 0.06133886231601415,
+      "upside": 0.06534718425369057,
+      "bearDownside": -0.2804811372334609,
+      "requiredMarginOfSafety": 0.3,
+      "entryPrice": 204.5946,
+      "accumulateLow": 175.3668,
+      "accumulateHigh": 204.5946,
+      "entryStatus": "BELOW FAIR VALUE",
+      "return5y": {
+        "capital": 0.017175668736041975,
+        "dividend": 0.043,
+        "total": 0.06017566873604197,
+        "byScenario": {
+          "bear": -0.06593226250424682,
+          "base": 0.08734910257904167,
+          "bull": 0.18140398098897587
+        }
+      },
+      "return10y": {
+        "capital": 0.03115819549191773,
+        "dividend": 0.043,
+        "total": 0.07415819549191772
+      },
+      "pctOf52wHigh": 0.6692279546286133,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "amber",
+          "detail": "P/E 10.7 → 12.2"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "green",
+          "detail": "CAGR 21.7%, 0 down yr(s)"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "amber",
+          "detail": "41.3% vs avg 43.1%"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "green",
+          "detail": "0.48x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "red",
+          "detail": "FCF/EBIT 34.3% over 5 yrs"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "green",
+          "detail": "39.2% vs 8.0%"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "7 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "red",
+          "detail": "weakening"
+        }
+      ],
+      "trapReds": 3,
+      "composite": 38.84153436834746,
+      "region": "nordic",
+      "rank": 19,
+      "regionRank": 11
+    },
+    {
+      "ticker": "EKTA-B.ST",
+      "name": "Elekta AB (B)",
+      "currency": "SEK",
+      "price": 62.5,
+      "weightedFairValue": 56.391,
+      "marginOfSafety": -0.10833289000017743,
+      "upside": -0.09774400000000005,
+      "bearDownside": -0.33999999999999997,
+      "requiredMarginOfSafety": 0.4,
+      "entryPrice": 33.834599999999995,
+      "accumulateLow": 28.1955,
+      "accumulateHigh": 33.834599999999995,
+      "entryStatus": "ABOVE FAIR VALUE",
+      "return5y": {
+        "capital": 0.007631965386406262,
+        "dividend": 0.041,
+        "total": 0.04863196538640627,
+        "byScenario": {
+          "bear": -0.03874372577790922,
+          "base": 0.06467411684196075,
+          "bull": 0.16544458414896077
+        }
+      },
+      "return10y": {
+        "capital": 0.018565757228075255,
+        "dividend": 0.041,
+        "total": 0.05956575722807526
+      },
+      "pctOf52wHigh": 0.937031484257871,
+      "trap": [
+        {
+          "indicator": "Forward vs trailing",
+          "light": "na",
+          "detail": "unavailable"
+        },
+        {
+          "indicator": "Revenue trend",
+          "light": "red",
+          "detail": "CAGR -15.8%, 4 down yr(s)"
+        },
+        {
+          "indicator": "Operating margin",
+          "light": "green",
+          "detail": "14.0% vs avg 8.2%"
+        },
+        {
+          "indicator": "Net debt/EBITDA",
+          "light": "green",
+          "detail": "1.30x"
+        },
+        {
+          "indicator": "FCF conversion",
+          "light": "red",
+          "detail": "FCF/EBIT 86.6% over 5 yrs"
+        },
+        {
+          "indicator": "ROIC vs WACC",
+          "light": "na",
+          "detail": "unavailable"
+        },
+        {
+          "indicator": "Verification flags",
+          "light": "red",
+          "detail": "5 flag(s)"
+        },
+        {
+          "indicator": "Competitive position",
+          "light": "red",
+          "detail": "weakening"
+        }
+      ],
+      "trapReds": 4,
+      "composite": 15.3393996814927,
+      "region": "nordic",
+      "rank": 20,
+      "regionRank": 12
+    }
+  ]
+}

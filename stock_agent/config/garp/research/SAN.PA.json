@@ -9,11 +9,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 98.33,
+      "value": 98.24,
       "period": "close",
-      "source": "tradingeconomics.com/san:fp",
-      "asOf": "2026-12-11",
-      "note": "Previous 99.63 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
+      "source": "tipranks.com/stocks/fr:san/historical-prices",
+      "asOf": "2026-12-14",
+      "note": "Previous 98.33 (2026-12-11). Feed stock-agent /decisions unreachable this run (2026-12-19, egress refused); beta and consensus unchanged."
     },
     "high52w": {
       "value": 100.44,

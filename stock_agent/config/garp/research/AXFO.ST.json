@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 278.7,
+      "value": 278.5,
       "period": "close",
       "source": "tipranks.com/stocks/se:axfo/historical-prices",
-      "asOf": "2026-12-10",
-      "note": "Previous 275.4 (2026-12-03). Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
+      "asOf": "2026-12-17",
+      "note": "Previous 278.7 (2026-12-10). Feed stock-agent /decisions unreachable this run (2026-12-19, egress refused); beta and consensus unchanged."
     },
     "high52w": {
       "value": null,

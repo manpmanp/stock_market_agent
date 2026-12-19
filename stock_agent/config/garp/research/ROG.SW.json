@@ -13,7 +13,7 @@
       "period": "close",
       "source": "stockanalysis.com/quote/swx/RO/history",
       "asOf": "2026-11-27",
-      "note": "CHF. stockanalysis SWX:RO line (same line as the previous halo-technologies RO quote); previous 415.8 (2026-11-12). Class label not shown on page. No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
+      "note": "CHF. stockanalysis SWX:RO line (same line as the previous halo-technologies RO quote); previous 415.8 (2026-11-12). Class label not shown on page. No newer close found 2026-12-19; value kept. Feed stock-agent /decisions unreachable this run (2026-12-19, egress refused); beta and consensus unchanged."
     },
     "high52w": {
       "value": 415.8,

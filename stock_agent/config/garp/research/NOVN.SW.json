@@ -9,11 +9,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 133.64,
+      "value": 131.54,
       "period": "close",
       "source": "tipranks.com/stocks/ch:novn/historical-prices",
-      "asOf": "2026-12-09",
-      "note": "Previous 133.3 (2026-12-04). Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
+      "asOf": "2026-12-11",
+      "note": "Previous 133.64 (2026-12-09). Feed stock-agent /decisions unreachable this run (2026-12-19, egress refused); beta and consensus unchanged."
     },
     "high52w": {
       "value": 135.22,

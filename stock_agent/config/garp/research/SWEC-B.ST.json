@@ -8,11 +8,11 @@
   "retrievedAt": "2026-11-13T12:00:00+01:00",
   "facts": {
     "price": {
-      "value": 143.5,
+      "value": 147.4,
       "period": "close",
-      "source": "stockanalysis.com/quote/sto/SWEC.B; tipranks se:swec.b",
-      "asOf": "2026-11-16",
-      "note": "Latest close found; newer quotes not retrievable this run. No newer close found 2026-12-12; value kept. Feed stock-agent /decisions unreachable this run (2026-12-12, egress refused); beta and consensus unchanged."
+      "source": "tipranks.com/stocks/se:swec.b/historical-prices",
+      "asOf": "2026-12-18",
+      "note": "Previous 143.5 (2026-11-16). Feed stock-agent /decisions unreachable this run (2026-12-19, egress refused); beta and consensus unchanged."
     },
     "high52w": {
       "value": 179.8,

@@ -1,10 +1,10 @@
 {
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-19",
   "picks": [
     {
       "category": "Top three overall",
       "ticker": "WKL.AS",
-      "why": "Only stock in the buy zone: 26% below fair value (EUR 91.94 on 4 Dec), 85% recurring revenue, 7% FCF yield, guidance confirmed. Entry at or below EUR 99.",
+      "why": "In the buy zone: 23% below fair value (EUR 95.08 on 18 Dec), 85% recurring revenue, 7% FCF yield, guidance confirmed. Entry at or below EUR 99.",
       "risk": "AI disruption of professional information; same risk as RELX, so do not treat the two as diversification."
     },
     {
@@ -16,8 +16,8 @@
     {
       "category": "Top three overall",
       "ticker": "SAP.DE",
-      "why": "Moved to near entry after an 11% fall: EUR 191 vs entry EUR 186, 18% below fair value. Cloud backlog +26% cc, net cash.",
-      "risk": "AI agents could reduce application seats; fundamentals not re-verified since 13 Nov (no new report)."
+      "why": "Now in the buy zone: EUR 179 on 16 Dec vs entry EUR 186, 23% below fair value. Cloud backlog +26% cc, net cash.",
+      "risk": "AI agents could reduce application seats; price down about 6% in a week and 17% in a month without a new report; fundamentals not re-verified since 13 Nov."
     },
     {
       "category": "Best defensive investment",
@@ -28,8 +28,8 @@
     {
       "category": "Best risk-adjusted growth",
       "ticker": "SAP.DE",
-      "why": "Cloud backlog +26% cc, net cash; now 18% below fair value and just above the EUR 186 entry.",
-      "risk": "Price fell 11% in three weeks without a new report; check the reason before acting."
+      "why": "Cloud backlog +26% cc, net cash; now 23% below fair value and below the EUR 186 entry.",
+      "risk": "Price keeps falling without a new report; check the reason before acting."
     },
     {
       "category": "Most attractive undervalued company",
